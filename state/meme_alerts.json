@@ -3268,5 +3268,15 @@
   "mcap": 24411,
   "liq": 9911.54,
   "score": 68.5
+ },
+ {
+  "addr": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+  "chain": "solana",
+  "symbol": "XRP1000",
+  "t": 1795901527,
+  "price": 0.0001193,
+  "mcap": 119307,
+  "liq": 23478.74,
+  "score": 68.7
  }
 ]
