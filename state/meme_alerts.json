@@ -3278,5 +3278,15 @@
   "mcap": 119307,
   "liq": 23478.74,
   "score": 68.7
+ },
+ {
+  "addr": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+  "chain": "solana",
+  "symbol": "SOL0",
+  "t": 1795901566,
+  "price": 1.73e-05,
+  "mcap": 17304,
+  "liq": 8044.54,
+  "score": 71.0
  }
 ]
