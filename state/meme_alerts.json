@@ -3288,5 +3288,35 @@
   "mcap": 17304,
   "liq": 8044.54,
   "score": 71.0
+ },
+ {
+  "addr": "9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump",
+  "chain": "solana",
+  "symbol": "WOLF21",
+  "t": 1795951803,
+  "price": 2.347e-05,
+  "mcap": 23473,
+  "liq": 9522.19,
+  "score": 75.2
+ },
+ {
+  "addr": "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+  "chain": "solana",
+  "symbol": "POD",
+  "t": 1795951803,
+  "price": 6.21e-05,
+  "mcap": 62107,
+  "liq": 17268.34,
+  "score": 74.9
+ },
+ {
+  "addr": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
+  "chain": "solana",
+  "symbol": "\u51cc\u9f99",
+  "t": 1795951803,
+  "price": 0.0001688,
+  "mcap": 168879,
+  "liq": 29215.92,
+  "score": 73.5
  }
 ]
