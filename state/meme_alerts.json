@@ -3328,5 +3328,25 @@
   "mcap": 8011,
   "liq": 14247.09,
   "score": 60.8
+ },
+ {
+  "addr": "t23eTuf4z3ib1w7PBZ59bF42FSVErNPnLWj3qrRpump",
+  "chain": "solana",
+  "symbol": "CMDT",
+  "t": 1795982173,
+  "price": 2.079e-05,
+  "mcap": 20416,
+  "liq": 9022.65,
+  "score": 76.9
+ },
+ {
+  "addr": "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
+  "chain": "solana",
+  "symbol": "GROKTIMUS",
+  "t": 1795982173,
+  "price": 7.508e-05,
+  "mcap": 75090,
+  "liq": 24407.67,
+  "score": 66.3
  }
 ]

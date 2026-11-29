@@ -543,5 +543,20 @@
  "0x3fFA3053705180E04f8B7405C24fBb071bF4b69c": {
   "t": 1795980691,
   "r": "alerted"
+ },
+ "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump": {
+  "t": 1795982173,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
+ },
+ "t23eTuf4z3ib1w7PBZ59bF42FSVErNPnLWj3qrRpump": {
+  "t": 1795982173,
+  "r": "alerted"
+ },
+ "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump": {
+  "t": 1795982173,
+  "r": "alerted"
  }
 }
