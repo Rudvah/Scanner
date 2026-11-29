@@ -3318,5 +3318,15 @@
   "mcap": 168879,
   "liq": 29215.92,
   "score": 73.5
+ },
+ {
+  "addr": "0x3fFA3053705180E04f8B7405C24fBb071bF4b69c",
+  "chain": "base",
+  "symbol": "SPACEX",
+  "t": 1795980691,
+  "price": 1.43e-06,
+  "mcap": 8011,
+  "liq": 14247.09,
+  "score": 60.8
  }
 ]
