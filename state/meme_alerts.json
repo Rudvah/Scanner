@@ -3348,5 +3348,25 @@
   "mcap": 75090,
   "liq": 24407.67,
   "score": 66.3
+ },
+ {
+  "addr": "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+  "chain": "solana",
+  "symbol": "RIKU",
+  "t": 1796036625,
+  "price": 9.27e-05,
+  "mcap": 92620,
+  "liq": 21289.62,
+  "score": 73.9
+ },
+ {
+  "addr": "GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ",
+  "chain": "solana",
+  "symbol": "DIT",
+  "t": 1796036625,
+  "price": 3.379e-05,
+  "mcap": 33795,
+  "liq": 11972.52,
+  "score": 63.8
  }
 ]
