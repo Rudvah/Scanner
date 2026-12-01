@@ -3368,5 +3368,55 @@
   "mcap": 33795,
   "liq": 11972.52,
   "score": 63.8
+ },
+ {
+  "addr": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+  "chain": "solana",
+  "symbol": "Winston",
+  "t": 1796084060,
+  "price": 0.0005722,
+  "mcap": 572111,
+  "liq": 56020.41,
+  "score": 83.1
+ },
+ {
+  "addr": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+  "chain": "solana",
+  "symbol": "SNGGLE",
+  "t": 1796084060,
+  "price": 4.546e-05,
+  "mcap": 45423,
+  "liq": 14217.55,
+  "score": 78.7
+ },
+ {
+  "addr": "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump",
+  "chain": "solana",
+  "symbol": "pork",
+  "t": 1796084060,
+  "price": 6.4e-05,
+  "mcap": 63925,
+  "liq": 17650.82,
+  "score": 77.8
+ },
+ {
+  "addr": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+  "chain": "solana",
+  "symbol": "Larpinu",
+  "t": 1796084060,
+  "price": 9.278e-05,
+  "mcap": 92617,
+  "liq": 21169.15,
+  "score": 72.8
+ },
+ {
+  "addr": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+  "chain": "solana",
+  "symbol": "CS",
+  "t": 1796084060,
+  "price": 0.0003341,
+  "mcap": 334123,
+  "liq": 40759.4,
+  "score": 71.5
  }
 ]
