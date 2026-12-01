@@ -3418,5 +3418,15 @@
   "mcap": 334123,
   "liq": 40759.4,
   "score": 71.5
+ },
+ {
+  "addr": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
+  "chain": "solana",
+  "symbol": "BATTLE",
+  "t": 1796142425,
+  "price": 4.84e-05,
+  "mcap": 48320,
+  "liq": 14562.48,
+  "score": 83.8
  }
 ]
