@@ -3428,5 +3428,35 @@
   "mcap": 48320,
   "liq": 14562.48,
   "score": 83.8
+ },
+ {
+  "addr": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
+  "chain": "solana",
+  "symbol": "SIE",
+  "t": 1796220159,
+  "price": 3.309e-05,
+  "mcap": 33059,
+  "liq": 12002.87,
+  "score": 81.2
+ },
+ {
+  "addr": "7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ",
+  "chain": "solana",
+  "symbol": "WRAPPED",
+  "t": 1796220159,
+  "price": 6.007e-05,
+  "mcap": 60075,
+  "liq": 17324.89,
+  "score": 80.4
+ },
+ {
+  "addr": "7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump",
+  "chain": "solana",
+  "symbol": "PJ.2.1",
+  "t": 1796220159,
+  "price": 6.589e-05,
+  "mcap": 65893,
+  "liq": 17504.97,
+  "score": 80.1
  }
 ]
