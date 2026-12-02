@@ -2116,5 +2116,57 @@
    "wise-token11": 0.088329,
    "evaa-protocol": 17.64
   }
+ },
+ {
+  "date": "2026-12-02",
+  "picks": {
+   "usual": 0.0108392,
+   "eigenlayer": 0.10426,
+   "avantis": 0.060422,
+   "across-protocol": 0.0437558,
+   "ston-2": 0.403505,
+   "resolv": 0.01412889,
+   "concrete": 0.135262,
+   "yield-basis": 0.067974
+  },
+  "universe": {
+   "usual": 0.0108392,
+   "eigenlayer": 0.10426,
+   "avantis": 0.060422,
+   "across-protocol": 0.0437558,
+   "ston-2": 0.403505,
+   "resolv": 0.01412889,
+   "concrete": 0.135262,
+   "yield-basis": 0.067974,
+   "zeus-network": 0.00596287,
+   "re": 0.21523,
+   "hyperlane": 0.0389758,
+   "unity-2": 0.998757,
+   "bio-protocol": 0.01485519,
+   "symmio": 0.00742157,
+   "mansory-token": 0.00600749,
+   "looped-hype": 69.26,
+   "startale-usd": 1.004,
+   "zama": 0.053928,
+   "brickken": 0.057944,
+   "opinion": 0.03164951,
+   "solomon": 0.489989,
+   "solstice": 0.02826957,
+   "umia": 0.248143,
+   "anvil": 0.00106893,
+   "cap-4": 0.091902,
+   "doppler-finance": 0.01260146,
+   "true": 0.052939,
+   "momentum-3": 0.122208,
+   "huma-finance": 0.00651867,
+   "flying-tulip": 0.099982,
+   "chutes": 10.64,
+   "zerobase": 0.052321,
+   "chip-2": 0.02989857,
+   "grove-2": 0.00492125,
+   "kaio": 0.01599055,
+   "wise-token11": 0.08997,
+   "evaa-protocol": 12.61
+  }
  }
 ]
