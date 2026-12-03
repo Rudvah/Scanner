@@ -3458,5 +3458,45 @@
   "mcap": 65893,
   "liq": 17504.97,
   "score": 80.1
+ },
+ {
+  "addr": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+  "chain": "solana",
+  "symbol": "LMEOW",
+  "t": 1796316353,
+  "price": 0.0001488,
+  "mcap": 148773,
+  "liq": 26302.95,
+  "score": 86.5
+ },
+ {
+  "addr": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
+  "chain": "solana",
+  "symbol": "LMEOW",
+  "t": 1796316353,
+  "price": 0.0001471,
+  "mcap": 147013,
+  "liq": 35039.41,
+  "score": 79.0
+ },
+ {
+  "addr": "0x221c1Ab0B73C9A39AB6AB70307Fd701eC3506777",
+  "chain": "base",
+  "symbol": "QCOIN",
+  "t": 1796316353,
+  "price": 1.337e-05,
+  "mcap": 12302,
+  "liq": 17832.02,
+  "score": 70.6
+ },
+ {
+  "addr": "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg",
+  "chain": "solana",
+  "symbol": "INO",
+  "t": 1796316353,
+  "price": 2.243e-05,
+  "mcap": 22433,
+  "liq": 9625.32,
+  "score": 70.0
  }
 ]
