@@ -3498,5 +3498,25 @@
   "mcap": 22433,
   "liq": 9625.32,
   "score": 70.0
+ },
+ {
+  "addr": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+  "chain": "solana",
+  "symbol": "Jesus",
+  "t": 1796375181,
+  "price": 0.0004151,
+  "mcap": 414699,
+  "liq": 46735.51,
+  "score": 71.7
+ },
+ {
+  "addr": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+  "chain": "solana",
+  "symbol": "OPCAT",
+  "t": 1796375181,
+  "price": 0.0001195,
+  "mcap": 119543,
+  "liq": 30996.36,
+  "score": 67.4
  }
 ]
