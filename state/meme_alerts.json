@@ -3518,5 +3518,45 @@
   "mcap": 119543,
   "liq": 30996.36,
   "score": 67.4
+ },
+ {
+  "addr": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+  "chain": "solana",
+  "symbol": "POINTLESS",
+  "t": 1796408077,
+  "price": 0.0001318,
+  "mcap": 131754,
+  "liq": 23654.69,
+  "score": 85.9
+ },
+ {
+  "addr": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+  "chain": "solana",
+  "symbol": "FALCON",
+  "t": 1796408077,
+  "price": 5.576e-05,
+  "mcap": 55705,
+  "liq": 15259.26,
+  "score": 79.7
+ },
+ {
+  "addr": "0xb23dd5341B698ff3a78ea1Ae8738441108bE5777",
+  "chain": "base",
+  "symbol": "JOW",
+  "t": 1796408077,
+  "price": 1.264e-05,
+  "mcap": 11629,
+  "liq": 16928.53,
+  "score": 68.4
+ },
+ {
+  "addr": "0xCC0a1C06BA0Ced2526c8919769CA166575D7CCC0",
+  "chain": "base",
+  "symbol": "CC0",
+  "t": 1796408077,
+  "price": 4.256e-05,
+  "mcap": 42561,
+  "liq": 11482.23,
+  "score": 61.6
  }
 ]
