@@ -3648,5 +3648,35 @@
   "mcap": 22137,
   "liq": 9335.16,
   "score": 66.0
+ },
+ {
+  "addr": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
+  "chain": "solana",
+  "symbol": "P=U55Y",
+  "t": 1796495824,
+  "price": 0.0003588,
+  "mcap": 358849,
+  "liq": 37769.57,
+  "score": 77.3
+ },
+ {
+  "addr": "0xeC2d8a2496678F0787C1793cbD0960225aF76777",
+  "chain": "base",
+  "symbol": "Blep",
+  "t": 1796495824,
+  "price": 1.009e-05,
+  "mcap": 9286,
+  "liq": 14096.24,
+  "score": 69.7
+ },
+ {
+  "addr": "GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump",
+  "chain": "solana",
+  "symbol": "Blep",
+  "t": 1796495824,
+  "price": 5.595e-05,
+  "mcap": 55857,
+  "liq": 15650.73,
+  "score": 60.9
  }
 ]
