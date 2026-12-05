@@ -3628,5 +3628,25 @@
   "mcap": 54756,
   "liq": 18031.03,
   "score": 70.0
+ },
+ {
+  "addr": "iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump",
+  "chain": "solana",
+  "symbol": "GHOSTLHQ",
+  "t": 1796463149,
+  "price": 2.177e-05,
+  "mcap": 21770,
+  "liq": 8389.36,
+  "score": 79.3
+ },
+ {
+  "addr": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
+  "chain": "solana",
+  "symbol": "KINDELIA",
+  "t": 1796463149,
+  "price": 2.213e-05,
+  "mcap": 22137,
+  "liq": 9335.16,
+  "score": 66.0
  }
 ]
