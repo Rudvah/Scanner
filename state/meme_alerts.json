@@ -3558,5 +3558,25 @@
   "mcap": 42561,
   "liq": 11482.23,
   "score": 61.6
+ },
+ {
+  "addr": "3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump",
+  "chain": "solana",
+  "symbol": "Tom",
+  "t": 1796433107,
+  "price": 5.739e-05,
+  "mcap": 57395,
+  "liq": 14383.91,
+  "score": 73.3
+ },
+ {
+  "addr": "7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
+  "chain": "solana",
+  "symbol": "TFEX",
+  "t": 1796433107,
+  "price": 0.0001032,
+  "mcap": 103293,
+  "liq": 27362.93,
+  "score": 68.5
  }
 ]
