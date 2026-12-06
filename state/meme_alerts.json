@@ -3678,5 +3678,15 @@
   "mcap": 55857,
   "liq": 15650.73,
   "score": 60.9
+ },
+ {
+  "addr": "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ",
+  "chain": "solana",
+  "symbol": "LPQC",
+  "t": 1796517960,
+  "price": 6.747e-05,
+  "mcap": 67470,
+  "liq": 15783.99,
+  "score": 63.0
  }
 ]
