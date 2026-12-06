@@ -1,36 +1,4 @@
 {
- "4jPVfKpDNzZ9WrVrPoDBAGPsVcu8zbkN2WUw5GiCpump": {
-  "t": 1795309007,
-  "r": "alerted"
- },
- "G74SSWk4qF4BeWfyR53fVZYqdNWo9wH7UR55jF4uuxds": {
-  "t": 1795309007,
-  "r": "alerted"
- },
- "3XsFunPdji9U1EgJXokZysw8SB3t74un89b6KLEVpump": {
-  "t": 1795333886,
-  "r": "unsafe",
-  "why": [
-   "Large Amount of LP Unlocked",
-   "Low Liquidity"
-  ]
- },
- "3D7YQcnXi6RMjWxheiE8VLuGXJTtgQkmyugGYvzjpump": {
-  "t": 1795333886,
-  "r": "alerted"
- },
- "6fVQAutGBLpyYJRiekVjSjvKidsmgZx14bKV5HSSpump": {
-  "t": 1795333886,
-  "r": "alerted"
- },
- "B7a7t2hRCfDWvWCXniiL2RXr1ViUNfQrQ4ATr79wpump": {
-  "t": 1795333886,
-  "r": "alerted"
- },
- "kPqBsUZuogprbq15ZpACwDzbUHSAxTxbhRrxmrDpump": {
-  "t": 1795333886,
-  "r": "alerted"
- },
  "B6wM98qkQKP71mhPA48S7No6TxM4KaXdFojDTZeUpump": {
   "t": 1795362923,
   "r": "alerted"
@@ -475,6 +443,18 @@
  },
  "6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": {
   "t": 1796517960,
+  "r": "alerted"
+ },
+ "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": {
+  "t": 1796545920,
+  "r": "alerted"
+ },
+ "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
+  "t": 1796545920,
+  "r": "alerted"
+ },
+ "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": {
+  "t": 1796545920,
   "r": "alerted"
  }
 }

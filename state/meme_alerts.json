@@ -3688,5 +3688,35 @@
   "mcap": 67470,
   "liq": 15783.99,
   "score": 63.0
+ },
+ {
+  "addr": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+  "chain": "solana",
+  "symbol": "PMC",
+  "t": 1796545920,
+  "price": 0.0006351,
+  "mcap": 635056,
+  "liq": 53388.18,
+  "score": 81.7
+ },
+ {
+  "addr": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
+  "chain": "solana",
+  "symbol": "POLYBEAR",
+  "t": 1796545920,
+  "price": 3.201e-05,
+  "mcap": 32012,
+  "liq": 15484.93,
+  "score": 70.9
+ },
+ {
+  "addr": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+  "chain": "solana",
+  "symbol": "Pinu",
+  "t": 1796545920,
+  "price": 0.0001121,
+  "mcap": 112176,
+  "liq": 23093.41,
+  "score": 69.7
  }
 ]
