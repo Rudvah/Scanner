@@ -3738,5 +3738,25 @@
   "mcap": 582047,
   "liq": 51066.43,
   "score": 69.7
+ },
+ {
+  "addr": "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump",
+  "chain": "solana",
+  "symbol": "\ud83d\udc4d",
+  "t": 1796601344,
+  "price": 3.364e-05,
+  "mcap": 33603,
+  "liq": 11040.5,
+  "score": 76.8
+ },
+ {
+  "addr": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+  "chain": "solana",
+  "symbol": "WBTC",
+  "t": 1796601344,
+  "price": 0.0003109,
+  "mcap": 310866,
+  "liq": 37466.36,
+  "score": 68.6
  }
 ]
