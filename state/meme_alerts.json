@@ -3718,5 +3718,25 @@
   "mcap": 112176,
   "liq": 23093.41,
   "score": 69.7
+ },
+ {
+  "addr": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+  "chain": "solana",
+  "symbol": "ELEPHANT",
+  "t": 1796578760,
+  "price": 2.98e-05,
+  "mcap": 29768,
+  "liq": 13439.82,
+  "score": 72.9
+ },
+ {
+  "addr": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+  "chain": "solana",
+  "symbol": "QROLL",
+  "t": 1796578760,
+  "price": 0.0005822,
+  "mcap": 582047,
+  "liq": 51066.43,
+  "score": 69.7
  }
 ]
