@@ -3758,5 +3758,55 @@
   "mcap": 310866,
   "liq": 37466.36,
   "score": 68.6
+ },
+ {
+  "addr": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+  "chain": "solana",
+  "symbol": "BI",
+  "t": 1796625089,
+  "price": 0.0005015,
+  "mcap": 501530,
+  "liq": 48396.44,
+  "score": 84.0
+ },
+ {
+  "addr": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+  "chain": "solana",
+  "symbol": "SATINU",
+  "t": 1796625089,
+  "price": 0.0005025,
+  "mcap": 502511,
+  "liq": 48001.66,
+  "score": 82.9
+ },
+ {
+  "addr": "DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump",
+  "chain": "solana",
+  "symbol": "Zhdun",
+  "t": 1796625089,
+  "price": 2.081e-05,
+  "mcap": 20777,
+  "liq": 8580.94,
+  "score": 70.7
+ },
+ {
+  "addr": "9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump",
+  "chain": "solana",
+  "symbol": "FISHBILL",
+  "t": 1796625089,
+  "price": 9.722e-05,
+  "mcap": 97223,
+  "liq": 20571.95,
+  "score": 68.1
+ },
+ {
+  "addr": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+  "chain": "solana",
+  "symbol": "MEME",
+  "t": 1796625089,
+  "price": 0.0006725,
+  "mcap": 672552,
+  "liq": 56419.86,
+  "score": 64.5
  }
 ]
