@@ -3808,5 +3808,35 @@
   "mcap": 672552,
   "liq": 56419.86,
   "score": 64.5
+ },
+ {
+  "addr": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
+  "chain": "solana",
+  "symbol": "Pikku",
+  "t": 1796675401,
+  "price": 5.304e-05,
+  "mcap": 52998,
+  "liq": 14211.84,
+  "score": 76.7
+ },
+ {
+  "addr": "0x5943C204c511739CAEc43Bee1d9146BB71ba7777",
+  "chain": "base",
+  "symbol": "AERO",
+  "t": 1796675401,
+  "price": 1.569e-05,
+  "mcap": 14431,
+  "liq": 18334,
+  "score": 64.4
+ },
+ {
+  "addr": "3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump",
+  "chain": "solana",
+  "symbol": "BTC",
+  "t": 1796675401,
+  "price": 8.216e-05,
+  "mcap": 82135,
+  "liq": 17931.99,
+  "score": 64.3
  }
 ]
