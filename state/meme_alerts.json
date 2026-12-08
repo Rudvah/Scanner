@@ -3838,5 +3838,25 @@
   "mcap": 82135,
   "liq": 17931.99,
   "score": 64.3
+ },
+ {
+  "addr": "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump",
+  "chain": "solana",
+  "symbol": "MIM",
+  "t": 1796712762,
+  "price": 0.0005605,
+  "mcap": 560424,
+  "liq": 50597.87,
+  "score": 89.3
+ },
+ {
+  "addr": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+  "chain": "solana",
+  "symbol": "GRINDOOR",
+  "t": 1796712762,
+  "price": 0.0003856,
+  "mcap": 385619,
+  "liq": 41540.2,
+  "score": 80.5
  }
 ]
