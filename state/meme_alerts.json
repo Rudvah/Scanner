@@ -3858,5 +3858,45 @@
   "mcap": 385619,
   "liq": 41540.2,
   "score": 80.5
+ },
+ {
+  "addr": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
+  "chain": "solana",
+  "symbol": "NOTHING",
+  "t": 1796757507,
+  "price": 0.0001533,
+  "mcap": 153327,
+  "liq": 25086.03,
+  "score": 86.1
+ },
+ {
+  "addr": "71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump",
+  "chain": "solana",
+  "symbol": "Jeje",
+  "t": 1796757507,
+  "price": 1.909e-05,
+  "mcap": 19097,
+  "liq": 8001.77,
+  "score": 69.4
+ },
+ {
+  "addr": "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1",
+  "chain": "solana",
+  "symbol": "Goji",
+  "t": 1796757507,
+  "price": 4.308e-05,
+  "mcap": 43089,
+  "liq": 12821.96,
+  "score": 69.0
+ },
+ {
+  "addr": "0xf67EE41d10B6ec7B762e73bC56bD8990068cB777",
+  "chain": "base",
+  "symbol": "KELD",
+  "t": 1796757507,
+  "price": 1.269e-05,
+  "mcap": 11673,
+  "liq": 16388.39,
+  "score": 68.6
  }
 ]
