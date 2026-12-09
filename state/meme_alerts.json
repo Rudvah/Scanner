@@ -3938,5 +3938,25 @@
   "mcap": 5144,
   "liq": 9213.17,
   "score": 78.8
+ },
+ {
+  "addr": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+  "chain": "solana",
+  "symbol": "TYRION",
+  "t": 1796840070,
+  "price": 4.569e-05,
+  "mcap": 45690,
+  "liq": 13237.62,
+  "score": 81.8
+ },
+ {
+  "addr": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
+  "chain": "solana",
+  "symbol": "KOTAKO",
+  "t": 1796840070,
+  "price": 2.122e-05,
+  "mcap": 21228,
+  "liq": 8584.81,
+  "score": 69.4
  }
 ]
