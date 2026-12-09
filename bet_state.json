@@ -2,21 +2,20 @@
  "seen": {
   "arb|02ef18ded1d7ed2c53c83802f1b260a4|h2h|None|Draw:4.40|Shakhtar Donetsk to win:1.70|\u0160K Slovan Bratislava to win:5.60": 1796682766.716606,
   "arb|035ff956c73ea2a9700fef5aaa880268|h2h|None|Borussia Dortmund to win:2.65|Draw:4.00|Inter Milan to win:2.72": 1796682766.716606,
-  "arb|24d5861f7f820bd4e070deaaa063fac9|totals|2.5|Over 2.5 goals:1.69|Under 2.5 goals:2.50": 1796578858.431293,
   "arb|2de9daab886f1298c62e23c7439b5a81|h2h|None|Draw:4.20|Lille to win:3.98|VfB Stuttgart to win:2.00": 1796764289.491013,
   "arb|2de9daab886f1298c62e23c7439b5a81|h2h|None|Draw:4.35|Lille to win:4.21|VfB Stuttgart to win:1.90": 1796682766.716606,
-  "arb|2f5dbee524f4b57f556d1f8f755f9fb5|h2h|None|Los Angeles Clippers to win:4.00|Minnesota Timberwolves to win:1.35": 1796578858.431293,
   "arb|30e99708798a975dc6d3c7ae8f72062f|totals|3.5|Over 3.5 goals:2.16|Under 3.5 goals:1.88": 1796682766.716606,
+  "arb|47bfe91f9fbf172b58a05ba2416f2f32|h2h|None|Draw:3.70|Elche CF to win:4.20|Sevilla to win:2.07": 1796860487.27204,
+  "arb|47bfe91f9fbf172b58a05ba2416f2f32|totals|2.5|Over 2.5 goals:2.05|Under 2.5 goals:1.98": 1796860487.27204,
   "arb|85c1782488b30523109ebc391efbd6b0|h2h|None|Draw:4.20|Feyenoord to win:3.00|Viking FK to win:2.38": 1796682766.716606,
   "arb|8742d72bd33f03a724809542a766f7d4|h2h|None|Como to win:2.60|Draw:4.10|Real Betis to win:2.76": 1796682766.716606,
   "arb|8742d72bd33f03a724809542a766f7d4|h2h|None|Como to win:2.66|Draw:4.00|Real Betis to win:2.75": 1796764289.491013,
   "arb|940d19d7badf9ce2d7ed05d9a8554024|h2h|None|Indiana Pacers to win:1.77|Miami Heat to win:2.52": 1796682766.716606,
   "arb|a0b196dc9126e2ff5b24e07f0b7cbad1|h2h|None|Bod\u00f8/Glimt to win:2.88|Draw:4.00|RC Lens to win:2.56": 1796764289.491013,
   "arb|a0b196dc9126e2ff5b24e07f0b7cbad1|h2h|None|Bod\u00f8/Glimt to win:2.95|Draw:4.20|RC Lens to win:2.41": 1796682766.716606,
-  "arb|c7bd9abc529347daa96b4268f0fa8c77|h2h|None|Denver Nuggets to win:1.15|Sacramento Kings to win:8.00": 1796578858.431293,
   "arb|c9c3058395e023c35505d79c505f7c23|h2h|None|AS Roma to win:1.53|Draw:5.20|Sporting Lisbon to win:6.75": 1796682766.716606,
-  "val|028e5ee425462599c489905e1781f155|Phoenix Suns to win|Betfair|4.70": 1796578858.431293,
   "val|2de9daab886f1298c62e23c7439b5a81|Lille to win|1xBet|3.98": 1796764289.491013,
+  "val|34ff61dda661c447d568b9cfa765c26d|Los Angeles Clippers to win|Smarkets|4.40": 1796860487.27204,
   "val|87632464088d5ba058a6778feb2dc1a7|Slavia Praha to win|Betfair|21.00": 1796682766.716606,
   "val|87632464088d5ba058a6778feb2dc1a7|Slavia Praha to win|Betsson|20.00": 1796682766.716606,
   "val|87632464088d5ba058a6778feb2dc1a7|Slavia Praha to win|Matchbook|21.00": 1796682766.716606,
@@ -25,12 +24,6 @@
   "val|87632464088d5ba058a6778feb2dc1a7|Slavia Praha to win|Unibet (NL)|20.00": 1796682766.716606,
   "val|87632464088d5ba058a6778feb2dc1a7|Slavia Praha to win|Unibet (SE)|20.00": 1796682766.716606,
   "val|940d19d7badf9ce2d7ed05d9a8554024|Miami Heat to win|Betfair|2.52": 1796682766.716606,
-  "val|940d19d7badf9ce2d7ed05d9a8554024|Miami Heat to win|Smarkets|2.50": 1796682766.716606,
-  "val|c7bd9abc529347daa96b4268f0fa8c77|Sacramento Kings to win|Betfair|8.00": 1796578858.431293,
-  "val|c7bd9abc529347daa96b4268f0fa8c77|Sacramento Kings to win|Matchbook|8.00": 1796578858.431293,
-  "val|c7bd9abc529347daa96b4268f0fa8c77|Sacramento Kings to win|Smarkets|8.00": 1796578858.431293,
-  "val|dce7c3c907eb304c1884dc9f87ecda2f|M\u00e1laga to win|Betfair|8.20": 1796578858.431293,
-  "val|dce7c3c907eb304c1884dc9f87ecda2f|M\u00e1laga to win|Matchbook|8.20": 1796578858.431293,
-  "val|dce7c3c907eb304c1884dc9f87ecda2f|M\u00e1laga to win|Smarkets|8.00": 1796578858.431293
+  "val|940d19d7badf9ce2d7ed05d9a8554024|Miami Heat to win|Smarkets|2.50": 1796682766.716606
  }
 }
