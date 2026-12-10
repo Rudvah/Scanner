@@ -3958,5 +3958,35 @@
   "mcap": 21228,
   "liq": 8584.81,
   "score": 69.4
+ },
+ {
+  "addr": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump",
+  "chain": "solana",
+  "symbol": "satoshipad",
+  "t": 1796888927,
+  "price": 8.27e-05,
+  "mcap": 82701,
+  "liq": 25429.75,
+  "score": 87.2
+ },
+ {
+  "addr": "0x4c3A6b23BC7E3B25dde7E382Fbf74130BEd7B2Cb",
+  "chain": "base",
+  "symbol": "satoshipad",
+  "t": 1796888927,
+  "price": 7.301e-05,
+  "mcap": 15188,
+  "liq": 18650.44,
+  "score": 69.2
+ },
+ {
+  "addr": "0x27837f09397d4e4cA25B6CFe2beE15C001a27226",
+  "chain": "base",
+  "symbol": "LAMPORT",
+  "t": 1796888927,
+  "price": 7.195e-05,
+  "mcap": 14966,
+  "liq": 18523.2,
+  "score": 65.2
  }
 ]
