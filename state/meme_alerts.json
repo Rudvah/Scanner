@@ -4008,5 +4008,15 @@
   "mcap": 54552,
   "liq": 19753.83,
   "score": 71.6
+ },
+ {
+  "addr": "2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump",
+  "chain": "solana",
+  "symbol": "LFG",
+  "t": 1796951181,
+  "price": 2.039e-05,
+  "mcap": 20396,
+  "liq": 8237.8,
+  "score": 79.5
  }
 ]
