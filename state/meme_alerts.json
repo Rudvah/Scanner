@@ -4018,5 +4018,15 @@
   "mcap": 20396,
   "liq": 8237.8,
   "score": 79.5
+ },
+ {
+  "addr": "BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH",
+  "chain": "solana",
+  "symbol": "BCAT",
+  "t": 1797008019,
+  "price": 5.148e-05,
+  "mcap": 51390,
+  "liq": 18248.23,
+  "score": 76.7
  }
 ]
