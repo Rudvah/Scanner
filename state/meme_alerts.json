@@ -3988,5 +3988,25 @@
   "mcap": 14966,
   "liq": 18523.2,
   "score": 65.2
+ },
+ {
+  "addr": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
+  "chain": "solana",
+  "symbol": "TESLA",
+  "t": 1796951137,
+  "price": 6.054e-05,
+  "mcap": 60457,
+  "liq": 15654.57,
+  "score": 84.9
+ },
+ {
+  "addr": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
+  "chain": "solana",
+  "symbol": "BITBUX",
+  "t": 1796951137,
+  "price": 5.464e-05,
+  "mcap": 54552,
+  "liq": 19753.83,
+  "score": 71.6
  }
 ]
