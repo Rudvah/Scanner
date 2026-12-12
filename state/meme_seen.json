@@ -356,5 +356,12 @@
  "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ": {
   "t": 1797064529,
   "r": "alerted"
+ },
+ "ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump": {
+  "t": 1797064556,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
  }
 }
