@@ -4028,5 +4028,15 @@
   "mcap": 51390,
   "liq": 18248.23,
   "score": 76.7
+ },
+ {
+  "addr": "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ",
+  "chain": "solana",
+  "symbol": "WDOG",
+  "t": 1797064529,
+  "price": 2.258e-05,
+  "mcap": 22460,
+  "liq": 8631.68,
+  "score": 65.3
  }
 ]
