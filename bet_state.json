@@ -1,23 +1,33 @@
 {
  "seen": {
-  "arb|2de9daab886f1298c62e23c7439b5a81|h2h|None|Draw:4.20|Lille to win:3.98|VfB Stuttgart to win:2.00": 1796764289.491013,
+  "arb|2c8e89da011b4cea07b855999e1af51d|h2h|None|Arsenal to win:1.69|Bournemouth to win:6.00|Draw:4.35": 1797041551.55707,
+  "arb|34d1c7380c6c304f12e434c3c87e430f|h2h|None|Draw:3.31|Nottingham Forest to win:2.45|Sunderland to win:3.95": 1797041551.55707,
   "arb|47bfe91f9fbf172b58a05ba2416f2f32|h2h|None|Draw:3.70|Elche CF to win:4.20|Sevilla to win:2.07": 1796860487.27204,
   "arb|47bfe91f9fbf172b58a05ba2416f2f32|h2h|None|Draw:3.72|Elche CF to win:4.35|Sevilla to win:2.04": 1796955758.360685,
   "arb|47bfe91f9fbf172b58a05ba2416f2f32|totals|2.5|Over 2.5 goals:2.05|Under 2.5 goals:1.98": 1796860487.27204,
+  "arb|6531f078db2bf0b53d3ea3c067f0ea9d|h2h|None|Draw:3.85|Leeds United to win:4.19|Liverpool to win:2.02": 1797041551.55707,
   "arb|6f104e29ae14ebba34d3b1059afbb51b|h2h|None|Chelsea to win:5.55|Draw:4.90|Manchester City to win:1.67": 1796955758.360685,
   "arb|719efb642d4e7a8c77f8eb9bd37e0039|h2h|None|Draw:3.85|Ipswich Town to win:3.80|Newcastle United to win:2.14": 1796955758.360685,
-  "arb|8742d72bd33f03a724809542a766f7d4|h2h|None|Como to win:2.66|Draw:4.00|Real Betis to win:2.75": 1796764289.491013,
-  "arb|a0b196dc9126e2ff5b24e07f0b7cbad1|h2h|None|Bod\u00f8/Glimt to win:2.88|Draw:4.00|RC Lens to win:2.56": 1796764289.491013,
-  "val|2de9daab886f1298c62e23c7439b5a81|Lille to win|1xBet|3.98": 1796764289.491013,
+  "arb|b98705db1a69c7166527803c3fb333fb|h2h|None|Draw:4.50|Rayo Vallecano to win:5.50|Villarreal to win:1.71": 1797041551.55707,
+  "arb|df7807df6be2c01cc46b590122c1cd7c|h2h|None|Aston Villa to win:2.10|Coventry City to win:4.02|Draw:3.80": 1797041551.55707,
   "val|34ff61dda661c447d568b9cfa765c26d|Los Angeles Clippers to win|Smarkets|4.40": 1796860487.27204,
   "val|52a005e23716872fc40b6471bdfcc80f|Real Racing Club de Santander to win|1xBet|7.40": 1796955758.360685,
   "val|52a005e23716872fc40b6471bdfcc80f|Real Racing Club de Santander to win|Marathon Bet|7.20": 1796955758.360685,
+  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|1xBet|20.00": 1797041551.55707,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|1xBet|22.00": 1796955758.360685,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Betfair|21.00": 1796955758.360685,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Betsson|21.00": 1796955758.360685,
+  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Coolbet|20.00": 1797041551.55707,
+  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Marathon Bet|19.75": 1797041551.55707,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Matchbook|21.00": 1796955758.360685,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Nordic Bet|22.00": 1796955758.360685,
+  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Sky Bet|20.00": 1797041551.55707,
   "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Unibet (NL)|21.00": 1796955758.360685,
-  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Unibet (SE)|21.00": 1796955758.360685
+  "val|a0779dbc294bff027431b9ab20c1ef45|M\u00e1laga to win|Unibet (SE)|21.00": 1796955758.360685,
+  "val|b0e098cb07f4916a905fbc0863b15492|CA Osasuna to win|Betfair|23.00": 1797041551.55707,
+  "val|b0e098cb07f4916a905fbc0863b15492|CA Osasuna to win|Betsson|22.00": 1797041551.55707,
+  "val|b0e098cb07f4916a905fbc0863b15492|CA Osasuna to win|Matchbook|23.00": 1797041551.55707,
+  "val|b0e098cb07f4916a905fbc0863b15492|CA Osasuna to win|Nordic Bet|22.00": 1797041551.55707,
+  "val|b0e098cb07f4916a905fbc0863b15492|CA Osasuna to win|Smarkets|21.98": 1797041551.55707
  }
 }
