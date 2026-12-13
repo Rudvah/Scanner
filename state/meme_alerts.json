@@ -4038,5 +4038,35 @@
   "mcap": 22460,
   "liq": 8631.68,
   "score": 65.3
+ },
+ {
+  "addr": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
+  "chain": "solana",
+  "symbol": "BEATCAT",
+  "t": 1797123180,
+  "price": 0.0005757,
+  "mcap": 575700,
+  "liq": 61290.92,
+  "score": 87.3
+ },
+ {
+  "addr": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
+  "chain": "solana",
+  "symbol": "DECINTERN",
+  "t": 1797123180,
+  "price": 9.373e-05,
+  "mcap": 93732,
+  "liq": 18891.1,
+  "score": 85.4
+ },
+ {
+  "addr": "7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH",
+  "chain": "solana",
+  "symbol": "TAIL",
+  "t": 1797123180,
+  "price": 0.000195,
+  "mcap": 195042,
+  "liq": 29697.86,
+  "score": 73.7
  }
 ]
