@@ -4088,5 +4088,45 @@
   "mcap": 27979,
   "liq": 10416.42,
   "score": 70.6
+ },
+ {
+  "addr": "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump",
+  "chain": "solana",
+  "symbol": "Dogeball",
+  "t": 1797225198,
+  "price": 0.0008062,
+  "mcap": 806209,
+  "liq": 59398.87,
+  "score": 75.1
+ },
+ {
+  "addr": "8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump",
+  "chain": "solana",
+  "symbol": "BCAT",
+  "t": 1797225198,
+  "price": 0.0001184,
+  "mcap": 118294,
+  "liq": 43167.11,
+  "score": 68.5
+ },
+ {
+  "addr": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+  "chain": "solana",
+  "symbol": "Thingy-Bob",
+  "t": 1797225198,
+  "price": 2.523e-05,
+  "mcap": 25231,
+  "liq": 9440.04,
+  "score": 63.4
+ },
+ {
+  "addr": "0x5b6cAb73BC3e82A8d17dC79b90FF9D172a5F4cd0",
+  "chain": "base",
+  "symbol": "CALYPSO",
+  "t": 1797225198,
+  "price": 3.623e-05,
+  "mcap": 11663,
+  "liq": 14543.56,
+  "score": 63.1
  }
 ]
