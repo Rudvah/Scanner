@@ -4128,5 +4128,25 @@
   "mcap": 11663,
   "liq": 14543.56,
   "score": 63.1
+ },
+ {
+  "addr": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+  "chain": "solana",
+  "symbol": "DRKT",
+  "t": 1797289684,
+  "price": 2.772e-05,
+  "mcap": 27723,
+  "liq": 10098.05,
+  "score": 72.3
+ },
+ {
+  "addr": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+  "chain": "solana",
+  "symbol": "LAST",
+  "t": 1797289684,
+  "price": 4.729e-05,
+  "mcap": 47213,
+  "liq": 12830.58,
+  "score": 68.8
  }
 ]
