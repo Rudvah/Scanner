@@ -4148,5 +4148,25 @@
   "mcap": 47213,
   "liq": 12830.58,
   "score": 68.8
+ },
+ {
+  "addr": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+  "chain": "solana",
+  "symbol": "Dogimus",
+  "t": 1797353727,
+  "price": 2.076e-05,
+  "mcap": 20731,
+  "liq": 8148.67,
+  "score": 76.2
+ },
+ {
+  "addr": "3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump",
+  "chain": "solana",
+  "symbol": "edgekit",
+  "t": 1797353727,
+  "price": 3.165e-05,
+  "mcap": 31624,
+  "liq": 10437.52,
+  "score": 64.4
  }
 ]
