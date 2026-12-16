@@ -4168,5 +4168,25 @@
   "mcap": 31624,
   "liq": 10437.52,
   "score": 64.4
+ },
+ {
+  "addr": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+  "chain": "solana",
+  "symbol": "SONNY",
+  "t": 1797407505,
+  "price": 0.0001775,
+  "mcap": 177537,
+  "liq": 48388.82,
+  "score": 80.7
+ },
+ {
+  "addr": "8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump",
+  "chain": "solana",
+  "symbol": "DI",
+  "t": 1797407505,
+  "price": 3.797e-05,
+  "mcap": 37979,
+  "liq": 11266.27,
+  "score": 74.2
  }
 ]
