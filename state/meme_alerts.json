@@ -4188,5 +4188,25 @@
   "mcap": 37979,
   "liq": 11266.27,
   "score": 74.2
+ },
+ {
+  "addr": "NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump",
+  "chain": "solana",
+  "symbol": "VAPE",
+  "t": 1797446351,
+  "price": 4.949e-05,
+  "mcap": 49449,
+  "liq": 13047.88,
+  "score": 84.4
+ },
+ {
+  "addr": "CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump",
+  "chain": "solana",
+  "symbol": "ZOO",
+  "t": 1797446351,
+  "price": 5.343e-05,
+  "mcap": 53440,
+  "liq": 14071.52,
+  "score": 80.6
  }
 ]
