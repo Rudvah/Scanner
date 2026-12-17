@@ -4208,5 +4208,35 @@
   "mcap": 53440,
   "liq": 14071.52,
   "score": 80.6
+ },
+ {
+  "addr": "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja",
+  "chain": "solana",
+  "symbol": "Moneycoin",
+  "t": 1797468236,
+  "price": 3.703e-05,
+  "mcap": 37036,
+  "liq": 12169.05,
+  "score": 74.4
+ },
+ {
+  "addr": "5FBBr3fLbMJ8hYBhuBMVLyUJRcDEBvekxpkbMBZkKWJi",
+  "chain": "solana",
+  "symbol": "SORRI",
+  "t": 1797468236,
+  "price": 2.011e-05,
+  "mcap": 20120,
+  "liq": 11789.89,
+  "score": 70.8
+ },
+ {
+  "addr": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
+  "chain": "solana",
+  "symbol": "whale",
+  "t": 1797468236,
+  "price": 6.586e-05,
+  "mcap": 65864,
+  "liq": 15509.49,
+  "score": 64.2
  }
 ]
