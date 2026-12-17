@@ -4268,5 +4268,35 @@
   "mcap": 19179,
   "liq": 25979.87,
   "score": 65.3
+ },
+ {
+  "addr": "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump",
+  "chain": "solana",
+  "symbol": "GIFTY",
+  "t": 1797533633,
+  "price": 0.0001087,
+  "mcap": 108704,
+  "liq": 20433.13,
+  "score": 72.1
+ },
+ {
+  "addr": "0x3Ae107B2a7A60E90b8a18233d95EB1DfEfBCB2C5",
+  "chain": "base",
+  "symbol": "DOG",
+  "t": 1797533633,
+  "price": 0.0001271,
+  "mcap": 30512,
+  "liq": 33730.67,
+  "score": 68.0
+ },
+ {
+  "addr": "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia",
+  "chain": "solana",
+  "symbol": "Dog",
+  "t": 1797533633,
+  "price": 1.466e-05,
+  "mcap": 14661,
+  "liq": 9567.17,
+  "score": 62.3
  }
 ]

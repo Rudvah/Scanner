@@ -1,20 +1,4 @@
 {
- "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": {
-  "t": 1796316353,
-  "r": "alerted"
- },
- "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": {
-  "t": 1796316353,
-  "r": "alerted"
- },
- "0x221c1Ab0B73C9A39AB6AB70307Fd701eC3506777": {
-  "t": 1796316353,
-  "r": "alerted"
- },
- "7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg": {
-  "t": 1796316353,
-  "r": "alerted"
- },
  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
   "t": 1796375181,
   "r": "alerted"
@@ -378,5 +362,31 @@
   "why": [
    "Creator history of rugged tokens"
   ]
+ },
+ "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": {
+  "t": 1797533633,
+  "r": "unsafe",
+  "why": [
+   "Low Liquidity"
+  ]
+ },
+ "8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp": {
+  "t": 1797533633,
+  "r": "unsafe",
+  "why": [
+   "Low Liquidity"
+  ]
+ },
+ "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump": {
+  "t": 1797533633,
+  "r": "alerted"
+ },
+ "0x3Ae107B2a7A60E90b8a18233d95EB1DfEfBCB2C5": {
+  "t": 1797533633,
+  "r": "alerted"
+ },
+ "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia": {
+  "t": 1797533633,
+  "r": "alerted"
  }
 }
