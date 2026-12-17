@@ -4238,5 +4238,35 @@
   "mcap": 65864,
   "liq": 15509.49,
   "score": 64.2
+ },
+ {
+  "addr": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
+  "chain": "solana",
+  "symbol": "GrinchInu",
+  "t": 1797490344,
+  "price": 3.359e-05,
+  "mcap": 33598,
+  "liq": 10537.59,
+  "score": 71.1
+ },
+ {
+  "addr": "0xE9041273926D1EF32820024C3697Caf503aFfe18",
+  "chain": "base",
+  "symbol": "TOYS",
+  "t": 1797490344,
+  "price": 0.0001214,
+  "mcap": 29144,
+  "liq": 32029.07,
+  "score": 65.6
+ },
+ {
+  "addr": "0x647eFb9f417AF279B2cDC8B49014Da1de3f95f2C",
+  "chain": "base",
+  "symbol": "TOYS",
+  "t": 1797490344,
+  "price": 7.991e-05,
+  "mcap": 19179,
+  "liq": 25979.87,
+  "score": 65.3
  }
 ]
