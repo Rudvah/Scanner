@@ -438,5 +438,17 @@
  "Dm7nYqnxwSMK2GEUoR6zjbejwRFiL75cx7iKjpA7tqn3": {
   "t": 1797558959,
   "r": "alerted"
+ },
+ "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": {
+  "t": 1797580150,
+  "r": "unsafe",
+  "why": [
+   "Top 10 holders high ownership",
+   "Single holder ownership"
+  ]
+ },
+ "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": {
+  "t": 1797580150,
+  "r": "alerted"
  }
 }

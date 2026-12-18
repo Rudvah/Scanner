@@ -4318,5 +4318,15 @@
   "mcap": 21612,
   "liq": 8459.93,
   "score": 72.7
+ },
+ {
+  "addr": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
+  "chain": "solana",
+  "symbol": "NETWORK",
+  "t": 1797580150,
+  "price": 3.358e-05,
+  "mcap": 33586,
+  "liq": 11113.2,
+  "score": 69.1
  }
 ]
