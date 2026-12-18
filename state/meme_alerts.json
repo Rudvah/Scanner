@@ -4328,5 +4328,35 @@
   "mcap": 33586,
   "liq": 11113.2,
   "score": 69.1
+ },
+ {
+  "addr": "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH",
+  "chain": "solana",
+  "symbol": "PEERSWAP",
+  "t": 1797604816,
+  "price": 4.605e-05,
+  "mcap": 46006,
+  "liq": 17561.76,
+  "score": 76.8
+ },
+ {
+  "addr": "BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1",
+  "chain": "solana",
+  "symbol": "HALO",
+  "t": 1797604816,
+  "price": 2.684e-05,
+  "mcap": 26005,
+  "liq": 10298.62,
+  "score": 73.5
+ },
+ {
+  "addr": "0x178f3eF8ad68479741e41a8068b3910d6cf8D2f5",
+  "chain": "base",
+  "symbol": "WOOFAGENT",
+  "t": 1797604816,
+  "price": 2.424e-05,
+  "mcap": 24194,
+  "liq": 17136.49,
+  "score": 62.4
  }
 ]
