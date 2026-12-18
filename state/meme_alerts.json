@@ -4408,5 +4408,25 @@
   "mcap": 29563,
   "liq": 10133.34,
   "score": 65.7
+ },
+ {
+  "addr": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+  "chain": "solana",
+  "symbol": "BAWK",
+  "t": 1797634808,
+  "price": 0.0002098,
+  "mcap": 209578,
+  "liq": 30016.17,
+  "score": 80.3
+ },
+ {
+  "addr": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+  "chain": "solana",
+  "symbol": "ARCH",
+  "t": 1797634808,
+  "price": 2.658e-05,
+  "mcap": 26559,
+  "liq": 9463.86,
+  "score": 70.6
  }
 ]
