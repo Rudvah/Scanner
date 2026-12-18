@@ -4358,5 +4358,55 @@
   "mcap": 24194,
   "liq": 17136.49,
   "score": 62.4
+ },
+ {
+  "addr": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
+  "chain": "solana",
+  "symbol": "2SAKURAS",
+  "t": 1797622119,
+  "price": 0.0001716,
+  "mcap": 171564,
+  "liq": 26504.94,
+  "score": 85.6
+ },
+ {
+  "addr": "0xf3D204b796647b126154C0445604071785C3c53C",
+  "chain": "base",
+  "symbol": "SNDKB",
+  "t": 1797622119,
+  "price": 1.574e-06,
+  "mcap": 8819,
+  "liq": 15588.05,
+  "score": 80.1
+ },
+ {
+  "addr": "Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm",
+  "chain": "solana",
+  "symbol": "WALTER",
+  "t": 1797622119,
+  "price": 0.000211,
+  "mcap": 210635,
+  "liq": 43089.89,
+  "score": 74.4
+ },
+ {
+  "addr": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
+  "chain": "solana",
+  "symbol": "SI",
+  "t": 1797622119,
+  "price": 0.0003339,
+  "mcap": 333907,
+  "liq": 37218.16,
+  "score": 70.5
+ },
+ {
+  "addr": "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump",
+  "chain": "solana",
+  "symbol": " \u8c46\u8c46",
+  "t": 1797622119,
+  "price": 2.956e-05,
+  "mcap": 29563,
+  "liq": 10133.34,
+  "score": 65.7
  }
 ]
