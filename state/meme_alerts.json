@@ -4298,5 +4298,25 @@
   "mcap": 14661,
   "liq": 9567.17,
   "score": 62.3
+ },
+ {
+  "addr": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
+  "chain": "solana",
+  "symbol": "Worgl",
+  "t": 1797558959,
+  "price": 5.318e-05,
+  "mcap": 53182,
+  "liq": 14510.46,
+  "score": 73.8
+ },
+ {
+  "addr": "Dm7nYqnxwSMK2GEUoR6zjbejwRFiL75cx7iKjpA7tqn3",
+  "chain": "solana",
+  "symbol": "raul",
+  "t": 1797558959,
+  "price": 2.165e-05,
+  "mcap": 21612,
+  "liq": 8459.93,
+  "score": 72.7
  }
 ]
