@@ -4518,5 +4518,45 @@
   "mcap": 142016,
   "liq": 25244.54,
   "score": 72.3
+ },
+ {
+  "addr": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+  "chain": "solana",
+  "symbol": "SixM",
+  "t": 1797716080,
+  "price": 0.0002034,
+  "mcap": 203038,
+  "liq": 31351.05,
+  "score": 75.4
+ },
+ {
+  "addr": "2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump",
+  "chain": "solana",
+  "symbol": "WEWO",
+  "t": 1797716080,
+  "price": 1.862e-05,
+  "mcap": 18623,
+  "liq": 8031.11,
+  "score": 72.6
+ },
+ {
+  "addr": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+  "chain": "solana",
+  "symbol": "INSTAR",
+  "t": 1797716080,
+  "price": 0.0004765,
+  "mcap": 476502,
+  "liq": 49316.88,
+  "score": 71.9
+ },
+ {
+  "addr": "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump",
+  "chain": "solana",
+  "symbol": "Hammy",
+  "t": 1797716080,
+  "price": 3.613e-05,
+  "mcap": 36073,
+  "liq": 11431.02,
+  "score": 61.9
  }
 ]
