@@ -4508,5 +4508,15 @@
   "mcap": 77200,
   "liq": 17587.11,
   "score": 74.3
+ },
+ {
+  "addr": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
+  "chain": "solana",
+  "symbol": "NR",
+  "t": 1797705658,
+  "price": 0.000142,
+  "mcap": 142016,
+  "liq": 25244.54,
+  "score": 72.3
  }
 ]
