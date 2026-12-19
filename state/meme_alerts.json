@@ -4558,5 +4558,35 @@
   "mcap": 36073,
   "liq": 11431.02,
   "score": 61.9
+ },
+ {
+  "addr": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+  "chain": "solana",
+  "symbol": "TMD",
+  "t": 1797717189,
+  "price": 2.068e-05,
+  "mcap": 20647,
+  "liq": 8404.88,
+  "score": 79.5
+ },
+ {
+  "addr": "8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump",
+  "chain": "solana",
+  "symbol": "goldcoin",
+  "t": 1797717189,
+  "price": 4.028e-05,
+  "mcap": 39279,
+  "liq": 15777.13,
+  "score": 79.0
+ },
+ {
+  "addr": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+  "chain": "solana",
+  "symbol": "GROOM",
+  "t": 1797717189,
+  "price": 1.933e-05,
+  "mcap": 19315,
+  "liq": 8015.39,
+  "score": 76.1
  }
 ]
