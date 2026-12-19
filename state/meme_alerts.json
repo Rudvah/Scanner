@@ -4498,5 +4498,15 @@
   "mcap": 248332,
   "liq": 34226.85,
   "score": 72.2
+ },
+ {
+  "addr": "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
+  "chain": "solana",
+  "symbol": "PIKACHU",
+  "t": 1797703566,
+  "price": 7.72e-05,
+  "mcap": 77200,
+  "liq": 17587.11,
+  "score": 74.3
  }
 ]
