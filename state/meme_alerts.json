@@ -4478,5 +4478,25 @@
   "mcap": 62561,
   "liq": 37404.8,
   "score": 61.5
+ },
+ {
+  "addr": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+  "chain": "solana",
+  "symbol": "WHOSRIGHT",
+  "t": 1797688272,
+  "price": 0.0001551,
+  "mcap": 154871,
+  "liq": 26444.95,
+  "score": 76.3
+ },
+ {
+  "addr": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
+  "chain": "solana",
+  "symbol": "INUTILITY",
+  "t": 1797688272,
+  "price": 0.0002483,
+  "mcap": 248332,
+  "liq": 34226.85,
+  "score": 72.2
  }
 ]
