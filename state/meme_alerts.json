@@ -4458,5 +4458,25 @@
   "mcap": 217176,
   "liq": 30697.68,
   "score": 79.2
+ },
+ {
+  "addr": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+  "chain": "solana",
+  "symbol": "SCLAUDE",
+  "t": 1797666137,
+  "price": 0.0001701,
+  "mcap": 169872,
+  "liq": 26907.05,
+  "score": 76.7
+ },
+ {
+  "addr": "0xB20000000000000000000065ed91aad9B9c8a833",
+  "chain": "base",
+  "symbol": "HYDRA",
+  "t": 1797666137,
+  "price": 6.256e-05,
+  "mcap": 62561,
+  "liq": 37404.8,
+  "score": 61.5
  }
 ]
