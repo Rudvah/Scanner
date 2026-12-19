@@ -4428,5 +4428,35 @@
   "mcap": 26559,
   "liq": 9463.86,
   "score": 70.6
+ },
+ {
+  "addr": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+  "chain": "solana",
+  "symbol": "Claude",
+  "t": 1797645520,
+  "price": 0.0002994,
+  "mcap": 299326,
+  "liq": 63096.55,
+  "score": 85.3
+ },
+ {
+  "addr": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+  "chain": "solana",
+  "symbol": "ASTRABLOX",
+  "t": 1797645520,
+  "price": 3.05e-05,
+  "mcap": 30510,
+  "liq": 10352.71,
+  "score": 82.9
+ },
+ {
+  "addr": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+  "chain": "solana",
+  "symbol": "ANGELS",
+  "t": 1797645520,
+  "price": 0.0002172,
+  "mcap": 217176,
+  "liq": 30697.68,
+  "score": 79.2
  }
 ]
