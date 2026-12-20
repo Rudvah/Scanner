@@ -4638,5 +4638,35 @@
   "mcap": 31842,
   "liq": 35265.7,
   "score": 68.3
+ },
+ {
+  "addr": "Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump",
+  "chain": "solana",
+  "symbol": "GIGADOGE",
+  "t": 1797744768,
+  "price": 2.656e-05,
+  "mcap": 25263,
+  "liq": 9567.67,
+  "score": 83.4
+ },
+ {
+  "addr": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
+  "chain": "solana",
+  "symbol": "LOLCOIN",
+  "t": 1797744768,
+  "price": 4.437e-05,
+  "mcap": 44313,
+  "liq": 17416.68,
+  "score": 76.0
+ },
+ {
+  "addr": "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump",
+  "chain": "solana",
+  "symbol": "NOSAAS",
+  "t": 1797744768,
+  "price": 4.713e-05,
+  "mcap": 47133,
+  "liq": 13251.4,
+  "score": 73.1
  }
 ]
