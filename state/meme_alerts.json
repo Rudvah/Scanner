@@ -4698,5 +4698,15 @@
   "mcap": 28357,
   "liq": 33091.52,
   "score": 70.0
+ },
+ {
+  "addr": "ECePE3wp2fovRonCBc98SKNeNFzjXeAZiECJfcMUETCH",
+  "chain": "solana",
+  "symbol": "ESTR",
+  "t": 1797798440,
+  "price": 2.418e-05,
+  "mcap": 24181,
+  "liq": 10375.19,
+  "score": 80.5
  }
 ]
