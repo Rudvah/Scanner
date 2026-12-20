@@ -4708,5 +4708,15 @@
   "mcap": 24181,
   "liq": 10375.19,
   "score": 80.5
+ },
+ {
+  "addr": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+  "chain": "solana",
+  "symbol": "Cheese",
+  "t": 1797810372,
+  "price": 3.279e-05,
+  "mcap": 32732,
+  "liq": 10798.44,
+  "score": 62.7
  }
 ]
