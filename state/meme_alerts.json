@@ -4588,5 +4588,55 @@
   "mcap": 19315,
   "liq": 8015.39,
   "score": 76.1
+ },
+ {
+  "addr": "BuBCt27MhC4LjF5Xdzp3juvfu6Qa3tVAxpSz8vEYCoiL",
+  "chain": "solana",
+  "symbol": "COIL",
+  "t": 1797726529,
+  "price": 4.941e-05,
+  "mcap": 49335,
+  "liq": 14608.85,
+  "score": 85.0
+ },
+ {
+  "addr": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
+  "chain": "solana",
+  "symbol": "DECLAUDE",
+  "t": 1797726529,
+  "price": 0.0001991,
+  "mcap": 199034,
+  "liq": 29635.89,
+  "score": 78.9
+ },
+ {
+  "addr": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
+  "chain": "solana",
+  "symbol": "OSTR",
+  "t": 1797726529,
+  "price": 0.0001578,
+  "mcap": 157632,
+  "liq": 26929.8,
+  "score": 78.5
+ },
+ {
+  "addr": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
+  "chain": "solana",
+  "symbol": "CA",
+  "t": 1797726529,
+  "price": 0.0001685,
+  "mcap": 168469,
+  "liq": 26655.27,
+  "score": 78.1
+ },
+ {
+  "addr": "0x9C29bcf8CaA81fCF936B5C68fad6C47E4ECA11c8",
+  "chain": "base",
+  "symbol": "INSTAR",
+  "t": 1797726529,
+  "price": 0.0001326,
+  "mcap": 31842,
+  "liq": 35265.7,
+  "score": 68.3
  }
 ]
