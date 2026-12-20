@@ -4668,5 +4668,35 @@
   "mcap": 47133,
   "liq": 13251.4,
   "score": 73.1
+ },
+ {
+  "addr": "CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D",
+  "chain": "solana",
+  "symbol": "R3D",
+  "t": 1797785411,
+  "price": 3.056e-05,
+  "mcap": 30563,
+  "liq": 12536.49,
+  "score": 80.1
+ },
+ {
+  "addr": "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump",
+  "chain": "solana",
+  "symbol": "SOLA",
+  "t": 1797785411,
+  "price": 4.763e-05,
+  "mcap": 47562,
+  "liq": 13230.16,
+  "score": 72.7
+ },
+ {
+  "addr": "0xe86C3E019C4482817ddb077727cF523bB0D67875",
+  "chain": "base",
+  "symbol": "NISEAI",
+  "t": 1797785411,
+  "price": 0.0001181,
+  "mcap": 28357,
+  "liq": 33091.52,
+  "score": 70.0
  }
 ]
