@@ -2984,5 +2984,55 @@
    "kaio": 0.01249859,
    "saturn": 0.061564
   }
+ },
+ {
+  "date": "2026-12-21",
+  "picks": {
+   "across-protocol": 0.04261161,
+   "avantis": 0.050438,
+   "eigenlayer": 0.072378,
+   "ston-2": 0.291075,
+   "yield-basis": 0.056707,
+   "resolv": 0.00887399,
+   "concrete": 0.14688,
+   "symmio": 0.00430095
+  },
+  "universe": {
+   "across-protocol": 0.04261161,
+   "avantis": 0.050438,
+   "eigenlayer": 0.072378,
+   "ston-2": 0.291075,
+   "yield-basis": 0.056707,
+   "resolv": 0.00887399,
+   "concrete": 0.14688,
+   "symmio": 0.00430095,
+   "re": 0.142141,
+   "unity-2": 0.998907,
+   "bio-protocol": 0.01168633,
+   "hyperlane": 0.02957626,
+   "startale-usd": 0.99586,
+   "looped-hype": 68.17,
+   "falcon-finance-ff": 0.04591189,
+   "brickken": 0.051499,
+   "mansory-token": 0.00572786,
+   "zama": 0.03150182,
+   "opinion": 0.02279291,
+   "umia": 0.246708,
+   "solstice": 0.02089976,
+   "solomon": 0.425165,
+   "anvil": 0.00069243,
+   "doppler-finance": 0.01378701,
+   "zerobase": 0.050958,
+   "grove-2": 0.00371625,
+   "saturn": 0.052053,
+   "chutes": 8.76,
+   "flying-tulip": 0.100501,
+   "cap-4": 0.092819,
+   "huma-finance": 0.00518353,
+   "momentum-3": 0.134517,
+   "wise-token11": 0.079727,
+   "kaio": 0.01192298,
+   "evaa-protocol": 0.458496
+  }
  }
 ]
