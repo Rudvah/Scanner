@@ -4758,5 +4758,15 @@
   "mcap": 249859,
   "liq": 14294.7,
   "score": 61.1
+ },
+ {
+  "addr": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+  "chain": "solana",
+  "symbol": "MIRIN",
+  "t": 1797853156,
+  "price": 0.0001558,
+  "mcap": 155513,
+  "liq": 26192.03,
+  "score": 64.7
  }
 ]
