@@ -1,12 +1,4 @@
 {
- "28XczUtv3RQzVoK55Vnhyceg9URVpTAeqz9RjUfmpump": {
-  "t": 1796601344,
-  "r": "alerted"
- },
- "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": {
-  "t": 1796601344,
-  "r": "alerted"
- },
  "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump": {
   "t": 1796625089,
   "r": "alerted"
@@ -516,6 +508,37 @@
  },
  "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
   "t": 1797810372,
+  "r": "alerted"
+ },
+ "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump": {
+  "t": 1797825498,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens",
+   "Top 10 holders high ownership"
+  ]
+ },
+ "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump": {
+  "t": 1797825498,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
+ },
+ "37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF": {
+  "t": 1797825498,
+  "r": "alerted"
+ },
+ "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump": {
+  "t": 1797825498,
+  "r": "alerted"
+ },
+ "Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump": {
+  "t": 1797825498,
+  "r": "alerted"
+ },
+ "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump": {
+  "t": 1797825498,
   "r": "alerted"
  }
 }

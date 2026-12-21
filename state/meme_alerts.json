@@ -4718,5 +4718,45 @@
   "mcap": 32732,
   "liq": 10798.44,
   "score": 62.7
+ },
+ {
+  "addr": "37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF",
+  "chain": "solana",
+  "symbol": "ANIMA",
+  "t": 1797825498,
+  "price": 5.739e-05,
+  "mcap": 55461,
+  "liq": 17519.91,
+  "score": 88.4
+ },
+ {
+  "addr": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
+  "chain": "solana",
+  "symbol": "PROBE",
+  "t": 1797825498,
+  "price": 3.99e-05,
+  "mcap": 39906,
+  "liq": 16646.05,
+  "score": 73.5
+ },
+ {
+  "addr": "Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump",
+  "chain": "solana",
+  "symbol": "BEACH",
+  "t": 1797825498,
+  "price": 2.993e-05,
+  "mcap": 29885,
+  "liq": 10389.91,
+  "score": 70.1
+ },
+ {
+  "addr": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump",
+  "chain": "solana",
+  "symbol": "DAUGHTER",
+  "t": 1797825498,
+  "price": 0.0002638,
+  "mcap": 249859,
+  "liq": 14294.7,
+  "score": 61.1
  }
 ]
