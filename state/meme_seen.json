@@ -1,23 +1,4 @@
 {
- "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump": {
-  "t": 1796675401,
-  "r": "unsafe",
-  "why": [
-   "Creator history of rugged tokens"
-  ]
- },
- "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump": {
-  "t": 1796675401,
-  "r": "alerted"
- },
- "0x5943C204c511739CAEc43Bee1d9146BB71ba7777": {
-  "t": 1796675401,
-  "r": "alerted"
- },
- "3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump": {
-  "t": 1796675401,
-  "r": "alerted"
- },
  "6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": {
   "t": 1796712762,
   "r": "alerted"
@@ -523,6 +504,25 @@
  },
  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
   "t": 1797853156,
+  "r": "alerted"
+ },
+ "HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": {
+  "t": 1797886102,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
+ },
+ "ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump": {
+  "t": 1797886102,
+  "r": "alerted"
+ },
+ "4sP843e44T7eXoEmkads4i6d3sxmGwMwBT7FwzUteB4u": {
+  "t": 1797886102,
+  "r": "alerted"
+ },
+ "0x3638ba3A0d25D71fEDeB8405f446F11199A8D4DC": {
+  "t": 1797886102,
   "r": "alerted"
  }
 }

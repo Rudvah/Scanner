@@ -4768,5 +4768,35 @@
   "mcap": 155513,
   "liq": 26192.03,
   "score": 64.7
+ },
+ {
+  "addr": "ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump",
+  "chain": "solana",
+  "symbol": "MAS",
+  "t": 1797886102,
+  "price": 5.736e-05,
+  "mcap": 57350,
+  "liq": 14716.92,
+  "score": 87.8
+ },
+ {
+  "addr": "4sP843e44T7eXoEmkads4i6d3sxmGwMwBT7FwzUteB4u",
+  "chain": "solana",
+  "symbol": "APEROAD",
+  "t": 1797886102,
+  "price": 2.617e-05,
+  "mcap": 26171,
+  "liq": 11330.59,
+  "score": 70.9
+ },
+ {
+  "addr": "0x3638ba3A0d25D71fEDeB8405f446F11199A8D4DC",
+  "chain": "base",
+  "symbol": "SOLC",
+  "t": 1797886102,
+  "price": 0.0001343,
+  "mcap": 32241,
+  "liq": 34412.92,
+  "score": 70.8
  }
 ]
