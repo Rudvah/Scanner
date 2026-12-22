@@ -4818,5 +4818,45 @@
   "mcap": 623146,
   "liq": 78726.7,
   "score": 76.0
+ },
+ {
+  "addr": "0xb20000000000000000000007bF17272ef67f5a40",
+  "chain": "base",
+  "symbol": "BASEMAS",
+  "t": 1797933017,
+  "price": 1.937e-05,
+  "mcap": 19373,
+  "liq": 16474.18,
+  "score": 79.2
+ },
+ {
+  "addr": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+  "chain": "solana",
+  "symbol": "Light",
+  "t": 1797933017,
+  "price": 0.0001499,
+  "mcap": 149951,
+  "liq": 25018.23,
+  "score": 72.7
+ },
+ {
+  "addr": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+  "chain": "solana",
+  "symbol": "oli",
+  "t": 1797933017,
+  "price": 3.919e-05,
+  "mcap": 39136,
+  "liq": 12121.45,
+  "score": 72.0
+ },
+ {
+  "addr": "0xcEDd0C9E4ABD3f38bd6FDC7B71256bf5C2552755",
+  "chain": "base",
+  "symbol": "RYOSHI",
+  "t": 1797933017,
+  "price": 9.698e-05,
+  "mcap": 23276,
+  "liq": 29247.15,
+  "score": 66.3
  }
 ]
