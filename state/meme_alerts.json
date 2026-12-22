@@ -4888,5 +4888,25 @@
   "mcap": 22261,
   "liq": 8575.86,
   "score": 71.1
+ },
+ {
+  "addr": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
+  "chain": "solana",
+  "symbol": "PILLMAS",
+  "t": 1797977839,
+  "price": 0.0001355,
+  "mcap": 135528,
+  "liq": 23601.79,
+  "score": 86.3
+ },
+ {
+  "addr": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
+  "chain": "solana",
+  "symbol": "zANT",
+  "t": 1797977839,
+  "price": 0.000199,
+  "mcap": 199023,
+  "liq": 47474.75,
+  "score": 80.8
  }
 ]
