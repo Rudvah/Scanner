@@ -4858,5 +4858,35 @@
   "mcap": 23276,
   "liq": 29247.15,
   "score": 66.3
+ },
+ {
+  "addr": "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump",
+  "chain": "solana",
+  "symbol": "SGRINCH",
+  "t": 1797960202,
+  "price": 0.0001635,
+  "mcap": 163552,
+  "liq": 25711.89,
+  "score": 83.6
+ },
+ {
+  "addr": "D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E",
+  "chain": "solana",
+  "symbol": "L2E",
+  "t": 1797960202,
+  "price": 3.515e-05,
+  "mcap": 35155,
+  "liq": 11920.42,
+  "score": 75.1
+ },
+ {
+  "addr": "GBrU4f9iydPyQ4R6MhoTH9pwaSqSUyG2VeD1p9e3pump",
+  "chain": "solana",
+  "symbol": "PS2",
+  "t": 1797960202,
+  "price": 2.226e-05,
+  "mcap": 22261,
+  "liq": 8575.86,
+  "score": 71.1
  }
 ]
