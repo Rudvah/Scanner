@@ -4798,5 +4798,25 @@
   "mcap": 32241,
   "liq": 34412.92,
   "score": 70.8
+ },
+ {
+  "addr": "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump",
+  "chain": "solana",
+  "symbol": "SANTAPILL",
+  "t": 1797906768,
+  "price": 6.758e-05,
+  "mcap": 67561,
+  "liq": 15866.88,
+  "score": 76.2
+ },
+ {
+  "addr": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+  "chain": "solana",
+  "symbol": "Pilly",
+  "t": 1797906768,
+  "price": 0.0006241,
+  "mcap": 623146,
+  "liq": 78726.7,
+  "score": 76.0
  }
 ]
