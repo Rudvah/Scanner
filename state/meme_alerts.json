@@ -4908,5 +4908,15 @@
   "mcap": 199023,
   "liq": 47474.75,
   "score": 80.8
+ },
+ {
+  "addr": "2T7JCN57FrKQK9wjw4ECuDKmDk86tnwxtv4C69dqpump",
+  "chain": "solana",
+  "symbol": "LICET",
+  "t": 1797993771,
+  "price": 5.74e-05,
+  "mcap": 57291,
+  "liq": 14508.08,
+  "score": 79.2
  }
 ]
