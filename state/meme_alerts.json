@@ -4938,5 +4938,35 @@
   "mcap": 25741,
   "liq": 9930.23,
   "score": 64.7
+ },
+ {
+  "addr": "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump",
+  "chain": "solana",
+  "symbol": "ZOLC",
+  "t": 1798045230,
+  "price": 0.000224,
+  "mcap": 224033,
+  "liq": 30750.02,
+  "score": 83.2
+ },
+ {
+  "addr": "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump",
+  "chain": "solana",
+  "symbol": "SANTARALLY",
+  "t": 1798045230,
+  "price": 8.469e-05,
+  "mcap": 84662,
+  "liq": 18249.69,
+  "score": 79.6
+ },
+ {
+  "addr": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
+  "chain": "solana",
+  "symbol": "CHIPS",
+  "t": 1798045230,
+  "price": 8.212e-05,
+  "mcap": 82122,
+  "liq": 29945.61,
+  "score": 78.7
  }
 ]

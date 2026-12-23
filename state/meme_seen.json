@@ -548,5 +548,25 @@
  "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump": {
   "t": 1798018460,
   "r": "alerted"
+ },
+ "y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": {
+  "t": 1798045230,
+  "r": "unsafe",
+  "why": [
+   "Top 10 holders high ownership",
+   "Single holder ownership"
+  ]
+ },
+ "HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump": {
+  "t": 1798045230,
+  "r": "alerted"
+ },
+ "CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump": {
+  "t": 1798045230,
+  "r": "alerted"
+ },
+ "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE": {
+  "t": 1798045230,
+  "r": "alerted"
  }
 }
