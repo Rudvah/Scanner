@@ -4918,5 +4918,25 @@
   "mcap": 57291,
   "liq": 14508.08,
   "score": 79.2
+ },
+ {
+  "addr": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
+  "chain": "solana",
+  "symbol": "LMEOW",
+  "t": 1798018460,
+  "price": 5.89e-07,
+  "mcap": 58905,
+  "liq": 18252.77,
+  "score": 66.8
+ },
+ {
+  "addr": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
+  "chain": "solana",
+  "symbol": "DOOM",
+  "t": 1798018460,
+  "price": 2.574e-05,
+  "mcap": 25741,
+  "liq": 9930.23,
+  "score": 64.7
  }
 ]
