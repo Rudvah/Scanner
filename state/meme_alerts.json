@@ -4968,5 +4968,25 @@
   "mcap": 82122,
   "liq": 29945.61,
   "score": 78.7
+ },
+ {
+  "addr": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
+  "chain": "solana",
+  "symbol": "ELONIUS",
+  "t": 1798063302,
+  "price": 0.0004045,
+  "mcap": 404295,
+  "liq": 66829.78,
+  "score": 84.5
+ },
+ {
+  "addr": "3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump",
+  "chain": "solana",
+  "symbol": "UNZIP",
+  "t": 1798063302,
+  "price": 6.025e-05,
+  "mcap": 60159,
+  "liq": 16288.3,
+  "score": 78.7
  }
 ]
