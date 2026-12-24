@@ -1,25 +1,5 @@
 [
  {
-  "addr": "0x82237adBE542846864e8899E5645B96F26cEf6eB",
-  "chain": "base",
-  "symbol": "CASINO",
-  "t": 1792750844,
-  "price": 0.0002188,
-  "mcap": 218824,
-  "liq": 8997.9,
-  "score": 66.6
- },
- {
-  "addr": "E8YeG61gTkBADYtnPcobeyMe6iBwbx5MkUGyNyhxpump",
-  "chain": "solana",
-  "symbol": "CI",
-  "t": 1792783620,
-  "price": 0.0008852,
-  "mcap": 880861,
-  "liq": 82036.7,
-  "score": 75.0
- },
- {
   "addr": "CokrQHPjaWjyXyU15LiN9rb62tgBuFiU78KD7fKiZtu1",
   "chain": "solana",
   "symbol": "SQUADS",
@@ -4998,5 +4978,25 @@
   "mcap": 76599,
   "liq": 20253.52,
   "score": 73.7
+ },
+ {
+  "addr": "Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump",
+  "chain": "solana",
+  "symbol": "NICHOLAS",
+  "t": 1798105870,
+  "price": 2.679e-05,
+  "mcap": 26761,
+  "liq": 9642.18,
+  "score": 81.0
+ },
+ {
+  "addr": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+  "chain": "solana",
+  "symbol": "ZECT",
+  "t": 1798105870,
+  "price": 6.905e-05,
+  "mcap": 68548,
+  "liq": 22122.18,
+  "score": 80.5
  }
 ]
