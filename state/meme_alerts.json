@@ -1,25 +1,5 @@
 [
  {
-  "addr": "0xc6cFbd7b8e280c899801e33176CAD0cED8F23b98",
-  "chain": "base",
-  "symbol": "IWRU",
-  "t": 1792750410,
-  "price": 0.0002228,
-  "mcap": 222870,
-  "liq": 9080.7,
-  "score": 67.4
- },
- {
-  "addr": "EHsTvXsE9LKgmzEhY51hadrQRMNQTwmuKoLPpPYWpump",
-  "chain": "solana",
-  "symbol": "Bear",
-  "t": 1792750410,
-  "price": 5.913e-05,
-  "mcap": 59130,
-  "liq": 19786.01,
-  "score": 65.5
- },
- {
   "addr": "0x82237adBE542846864e8899E5645B96F26cEf6eB",
   "chain": "base",
   "symbol": "CASINO",
@@ -4988,5 +4968,35 @@
   "mcap": 60159,
   "liq": 16288.3,
   "score": 78.7
+ },
+ {
+  "addr": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+  "chain": "solana",
+  "symbol": "LEAR",
+  "t": 1798080696,
+  "price": 0.0006942,
+  "mcap": 684656,
+  "liq": 33674.12,
+  "score": 85.7
+ },
+ {
+  "addr": "7gEDWVEaXFi9AtSeG7hZyUgESYG1DJXXtqJAFf4tpump",
+  "chain": "solana",
+  "symbol": "Grapeify",
+  "t": 1798080696,
+  "price": 2.241e-05,
+  "mcap": 22412,
+  "liq": 8625.35,
+  "score": 76.3
+ },
+ {
+  "addr": "F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK",
+  "chain": "solana",
+  "symbol": "CLANKER",
+  "t": 1798080696,
+  "price": 7.659e-05,
+  "mcap": 76599,
+  "liq": 20253.52,
+  "score": 73.7
  }
 ]
