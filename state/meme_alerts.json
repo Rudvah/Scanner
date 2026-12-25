@@ -1,35 +1,5 @@
 [
  {
-  "addr": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
-  "chain": "solana",
-  "symbol": "DONNA",
-  "t": 1792804876,
-  "price": 6.439e-05,
-  "mcap": 61739,
-  "liq": 19948.76,
-  "score": 83.7
- },
- {
-  "addr": "0x8b4086C85bF0538aDC4FD026E2aF18eC15DAFa1f",
-  "chain": "base",
-  "symbol": "LIQUIDBGT",
-  "t": 1792804876,
-  "price": 1.139e-06,
-  "mcap": 6381,
-  "liq": 9861.25,
-  "score": 79.0
- },
- {
-  "addr": "CA8q2mkYWZnUNqYmf6pxyxAPZsmSe2EG9P7hHMW5pump",
-  "chain": "solana",
-  "symbol": "REMUS",
-  "t": 1792804876,
-  "price": 0.0001945,
-  "mcap": 191835,
-  "liq": 37340.56,
-  "score": 70.2
- },
- {
   "addr": "59NZWxgJWRoHdXxsBFrXLBq4NEa9RBsmmFUqseLzpump",
   "chain": "solana",
   "symbol": "DPM",
@@ -4998,5 +4968,35 @@
   "mcap": 579515,
   "liq": 154224.92,
   "score": 65.5
+ },
+ {
+  "addr": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+  "chain": "solana",
+  "symbol": "DSI",
+  "t": 1798192423,
+  "price": 0.0003307,
+  "mcap": 330546,
+  "liq": 63931.5,
+  "score": 84.9
+ },
+ {
+  "addr": "85CXWidELgWqGq3tUo2vFxtW2R7xsxC6ab19kB7i6xFN",
+  "chain": "solana",
+  "symbol": "CTRL",
+  "t": 1798192423,
+  "price": 1.431e-05,
+  "mcap": 14315,
+  "liq": 8124.32,
+  "score": 73.0
+ },
+ {
+  "addr": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+  "chain": "solana",
+  "symbol": "RACCT",
+  "t": 1798192423,
+  "price": 0.0001282,
+  "mcap": 128026,
+  "liq": 24874.53,
+  "score": 72.6
  }
 ]
