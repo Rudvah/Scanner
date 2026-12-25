@@ -1,25 +1,5 @@
 [
  {
-  "addr": "0x648a6a60c00011b2f8FeA7B1F30D2c2E9b0845a2",
-  "chain": "base",
-  "symbol": "UTDF",
-  "t": 1792794705,
-  "price": 5.267e-07,
-  "mcap": 52677,
-  "liq": 51083.45,
-  "score": 60.0
- },
- {
-  "addr": "HJcPYoVCbJM3mqMNRMNUDu4h7DiC7tb7WfJZfumvpump",
-  "chain": "solana",
-  "symbol": "STANLEY",
-  "t": 1792804876,
-  "price": 0.0001236,
-  "mcap": 123683,
-  "liq": 28937.52,
-  "score": 90.8
- },
- {
   "addr": "FMqWsXKaAe41Kxfji7v5cpzQmr2gKAteAi9wREmkpump",
   "chain": "solana",
   "symbol": "DONNA",
@@ -4998,5 +4978,25 @@
   "mcap": 39271,
   "liq": 12081.61,
   "score": 80.1
+ },
+ {
+  "addr": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump",
+  "chain": "solana",
+  "symbol": "PS5",
+  "t": 1798166519,
+  "price": 4.905e-05,
+  "mcap": 48963,
+  "liq": 14347.83,
+  "score": 69.9
+ },
+ {
+  "addr": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
+  "chain": "solana",
+  "symbol": "SANTAKEK",
+  "t": 1798166519,
+  "price": 0.0005795,
+  "mcap": 579515,
+  "liq": 154224.92,
+  "score": 65.5
  }
 ]
