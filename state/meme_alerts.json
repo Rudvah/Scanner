@@ -1,35 +1,5 @@
 [
  {
-  "addr": "0xdD6d33ed2076a4BCAf535841B108d9Bc116bAb91",
-  "chain": "base",
-  "symbol": "SPACEX",
-  "t": 1792822313,
-  "price": 9.94e-07,
-  "mcap": 5567,
-  "liq": 9201.38,
-  "score": 63.8
- },
- {
-  "addr": "BzA6JBKgH8qK3XzBpXUiF283jd1k7yCKzwJEiEFAhc68",
-  "chain": "solana",
-  "symbol": "SLOPCOIN",
-  "t": 1792841070,
-  "price": 0.0001189,
-  "mcap": 115056,
-  "liq": 27789.02,
-  "score": 82.9
- },
- {
-  "addr": "DEL3KmMovmE57YmwzFYFkMuNDs3PZyi3qMvP9Jyfpump",
-  "chain": "solana",
-  "symbol": "HUG",
-  "t": 1792841070,
-  "price": 0.0001178,
-  "mcap": 111908,
-  "liq": 28231.57,
-  "score": 74.0
- },
- {
   "addr": "Ap9VJCDz3QMHM2Ef93cmJ5fkz3UDjSh6YDAGhgPdpump",
   "chain": "solana",
   "symbol": "$MRLY",
@@ -4998,5 +4968,35 @@
   "mcap": 71567,
   "liq": 17223.32,
   "score": 78.0
+ },
+ {
+  "addr": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+  "chain": "solana",
+  "symbol": "ZECARD",
+  "t": 1798236167,
+  "price": 0.0002526,
+  "mcap": 252563,
+  "liq": 51356.34,
+  "score": 86.9
+ },
+ {
+  "addr": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde",
+  "chain": "solana",
+  "symbol": "GENESIS",
+  "t": 1798236167,
+  "price": 4.871e-05,
+  "mcap": 48719,
+  "liq": 17088.74,
+  "score": 86.9
+ },
+ {
+  "addr": "94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump",
+  "chain": "solana",
+  "symbol": "JCARD",
+  "t": 1798236167,
+  "price": 1.88e-05,
+  "mcap": 18769,
+  "liq": 8035.62,
+  "score": 73.7
  }
 ]

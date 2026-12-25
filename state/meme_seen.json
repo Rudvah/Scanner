@@ -612,5 +612,24 @@
  "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": {
   "t": 1798218252,
   "r": "alerted"
+ },
+ "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": {
+  "t": 1798236167,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
+ },
+ "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": {
+  "t": 1798236167,
+  "r": "alerted"
+ },
+ "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde": {
+  "t": 1798236167,
+  "r": "alerted"
+ },
+ "94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump": {
+  "t": 1798236167,
+  "r": "alerted"
  }
 }
