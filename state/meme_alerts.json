@@ -1,15 +1,5 @@
 [
  {
-  "addr": "FFPSPaZ6pZEeVET743ZBxAhbwQqKZhRp997dMWDNpump",
-  "chain": "solana",
-  "symbol": "baldcat",
-  "t": 1792822313,
-  "price": 7.447e-05,
-  "mcap": 71092,
-  "liq": 22585.69,
-  "score": 69.0
- },
- {
   "addr": "0xdD6d33ed2076a4BCAf535841B108d9Bc116bAb91",
   "chain": "base",
   "symbol": "SPACEX",
@@ -4998,5 +4988,15 @@
   "mcap": 27986,
   "liq": 33242.14,
   "score": 70.6
+ },
+ {
+  "addr": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
+  "chain": "solana",
+  "symbol": "Pumpmas",
+  "t": 1798218252,
+  "price": 7.156e-05,
+  "mcap": 71567,
+  "liq": 17223.32,
+  "score": 78.0
  }
 ]
