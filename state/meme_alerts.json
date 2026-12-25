@@ -1,35 +1,5 @@
 [
  {
-  "addr": "59NZWxgJWRoHdXxsBFrXLBq4NEa9RBsmmFUqseLzpump",
-  "chain": "solana",
-  "symbol": "DPM",
-  "t": 1792822313,
-  "price": 0.0001499,
-  "mcap": 147968,
-  "liq": 32149.22,
-  "score": 82.5
- },
- {
-  "addr": "BLAZEgnrPc5rw1NGPAdUYT3S5AtyoDaPM2WneBk7uYz8",
-  "chain": "solana",
-  "symbol": "BLAZE",
-  "t": 1792822313,
-  "price": 5.402e-05,
-  "mcap": 53167,
-  "liq": 18089.69,
-  "score": 80.1
- },
- {
-  "addr": "B7cX5wW3wxHhRzSYTpM56YgMo8pesJjJk6ehz8aXpump",
-  "chain": "solana",
-  "symbol": "John",
-  "t": 1792822313,
-  "price": 8.563e-05,
-  "mcap": 81939,
-  "liq": 23901.46,
-  "score": 77.4
- },
- {
   "addr": "FFPSPaZ6pZEeVET743ZBxAhbwQqKZhRp997dMWDNpump",
   "chain": "solana",
   "symbol": "baldcat",
@@ -4998,5 +4968,35 @@
   "mcap": 128026,
   "liq": 24874.53,
   "score": 72.6
+ },
+ {
+  "addr": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL",
+  "chain": "solana",
+  "symbol": "REPL",
+  "t": 1798218204,
+  "price": 0.0001486,
+  "mcap": 144223,
+  "liq": 25286.34,
+  "score": 77.8
+ },
+ {
+  "addr": "FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump",
+  "chain": "solana",
+  "symbol": "JELLYPAY",
+  "t": 1798218204,
+  "price": 2.451e-05,
+  "mcap": 24477,
+  "liq": 9773.96,
+  "score": 73.5
+ },
+ {
+  "addr": "0x03626829eaF038cBb4884a9Dd96269a18586b92a",
+  "chain": "base",
+  "symbol": "TAPP",
+  "t": 1798218204,
+  "price": 0.0001166,
+  "mcap": 27986,
+  "liq": 33242.14,
+  "score": 70.6
  }
 ]
