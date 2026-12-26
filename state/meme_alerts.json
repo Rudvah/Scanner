@@ -1,35 +1,5 @@
 [
  {
-  "addr": "BTCk1ZAAGrbSq7e4L7mg8oiRKRqafkUbeLQpXeGq9BTC",
-  "chain": "solana",
-  "symbol": "BTC",
-  "t": 1792925090,
-  "price": 0.0002291,
-  "mcap": 220099,
-  "liq": 41985.85,
-  "score": 64.8
- },
- {
-  "addr": "5QREAgtfP1NkuymRaFdHxr5QNF2Yry9M1YCyaompump",
-  "chain": "solana",
-  "symbol": "PumpkinBot",
-  "t": 1792939694,
-  "price": 0.0003514,
-  "mcap": 343047,
-  "liq": 49528.34,
-  "score": 79.2
- },
- {
-  "addr": "BY9TNoqwmeZUQwAWDjFcNziBZR567889xzWnbXQipump",
-  "chain": "solana",
-  "symbol": "KEKW",
-  "t": 1792939694,
-  "price": 7.427e-05,
-  "mcap": 71007,
-  "liq": 22538.1,
-  "score": 70.1
- },
- {
   "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
   "chain": "solana",
   "symbol": "mihao",
@@ -4998,5 +4968,35 @@
   "mcap": 37301,
   "liq": 11860.93,
   "score": 68.2
+ },
+ {
+  "addr": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
+  "chain": "solana",
+  "symbol": "BELIEVE",
+  "t": 1798327435,
+  "price": 0.0003034,
+  "mcap": 303473,
+  "liq": 36025.01,
+  "score": 81.7
+ },
+ {
+  "addr": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+  "chain": "solana",
+  "symbol": "$1PILLY",
+  "t": 1798327435,
+  "price": 0.000695,
+  "mcap": 694944,
+  "liq": 54900.11,
+  "score": 78.3
+ },
+ {
+  "addr": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork",
+  "chain": "solana",
+  "symbol": "FORK",
+  "t": 1798327435,
+  "price": 8.686e-05,
+  "mcap": 86863,
+  "liq": 19824.47,
+  "score": 72.3
  }
 ]
