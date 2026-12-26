@@ -1,15 +1,5 @@
 [
  {
-  "addr": "29qFbbCuNi84iojLL9D5xgrotrmDKnGZmCqKbofDpump",
-  "chain": "solana",
-  "symbol": "WingSlop",
-  "t": 1792906859,
-  "price": 2.828e-05,
-  "mcap": 26984,
-  "liq": 12718.77,
-  "score": 70.7
- },
- {
   "addr": "3R1Kry3rj4xpFwud5quHtpQQxh6e8gwp25qiaEqBXkid",
   "chain": "solana",
   "symbol": "KID",
@@ -4998,5 +4988,15 @@
   "mcap": 42836,
   "liq": 14427.57,
   "score": 65.3
+ },
+ {
+  "addr": "0xb2000000000000000000008a87392e8650999911",
+  "chain": "base",
+  "symbol": "JAIL",
+  "t": 1798299351,
+  "price": 0.0001421,
+  "mcap": 140695,
+  "liq": 9474.76,
+  "score": 73.7
  }
 ]
