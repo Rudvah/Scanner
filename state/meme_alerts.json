@@ -1,45 +1,5 @@
 [
  {
-  "addr": "3R1Kry3rj4xpFwud5quHtpQQxh6e8gwp25qiaEqBXkid",
-  "chain": "solana",
-  "symbol": "KID",
-  "t": 1792906886,
-  "price": 6.821e-05,
-  "mcap": 66803,
-  "liq": 21664.12,
-  "score": 71.2
- },
- {
-  "addr": "AU1wrM9Ckr1d32miArN4PK28Zez4Pg6yF9TXdnHMpump",
-  "chain": "solana",
-  "symbol": "MOE",
-  "t": 1792925055,
-  "price": 1.439e-05,
-  "mcap": 13666,
-  "liq": 8339.34,
-  "score": 74.7
- },
- {
-  "addr": "JBdcnX7qT4yVsTWHQzzCzTbsR7QsNd8YvziA5ziJpump",
-  "chain": "solana",
-  "symbol": "Wolves",
-  "t": 1792925055,
-  "price": 2.512e-05,
-  "mcap": 24188,
-  "liq": 11679.4,
-  "score": 74.7
- },
- {
-  "addr": "EkoUukobG5ZTV1NLHydKErij6WkE11NKGsobGwtApump",
-  "chain": "solana",
-  "symbol": "Bear",
-  "t": 1792925055,
-  "price": 9.216e-05,
-  "mcap": 92166,
-  "liq": 24175.46,
-  "score": 69.1
- },
- {
   "addr": "BTCk1ZAAGrbSq7e4L7mg8oiRKRqafkUbeLQpXeGq9BTC",
   "chain": "solana",
   "symbol": "BTC",
@@ -4998,5 +4958,45 @@
   "mcap": 140695,
   "liq": 9474.76,
   "score": 73.7
+ },
+ {
+  "addr": "Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9",
+  "chain": "solana",
+  "symbol": "IMP",
+  "t": 1798314934,
+  "price": 2.835e-05,
+  "mcap": 28226,
+  "liq": 10252.76,
+  "score": 75.3
+ },
+ {
+  "addr": "2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R",
+  "chain": "solana",
+  "symbol": "DINO",
+  "t": 1798314934,
+  "price": 3.3e-05,
+  "mcap": 33009,
+  "liq": 11888.88,
+  "score": 70.3
+ },
+ {
+  "addr": "F89M6upPNNHm1T96SqTeDApMCrLskf4HtuDnWUfHhigh",
+  "chain": "solana",
+  "symbol": "TOMMY",
+  "t": 1798314934,
+  "price": 1.306e-05,
+  "mcap": 13065,
+  "liq": 11126.89,
+  "score": 69.6
+ },
+ {
+  "addr": "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump",
+  "chain": "solana",
+  "symbol": "didi",
+  "t": 1798314934,
+  "price": 3.73e-05,
+  "mcap": 37301,
+  "liq": 11860.93,
+  "score": 68.2
  }
 ]
