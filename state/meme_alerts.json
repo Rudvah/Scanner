@@ -1,45 +1,5 @@
 [
  {
-  "addr": "8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump",
-  "chain": "solana",
-  "symbol": "NETWORK",
-  "t": 1792881480,
-  "price": 0.0001224,
-  "mcap": 116384,
-  "liq": 28216.31,
-  "score": 81.4
- },
- {
-  "addr": "hFF4rkdzsaoYhkz4dGEQepGmHCBTVFFCoaLXbJqpump",
-  "chain": "solana",
-  "symbol": "WRHND",
-  "t": 1792881480,
-  "price": 0.001373,
-  "mcap": 1368842,
-  "liq": 103552.45,
-  "score": 69.3
- },
- {
-  "addr": "DgmECo2oh1h7WC7sb7Y25fuH6YLBDCnjCBzKbVQ1pump",
-  "chain": "solana",
-  "symbol": "REACHY",
-  "t": 1792889364,
-  "price": 0.0002176,
-  "mcap": 214286,
-  "liq": 38361.72,
-  "score": 81.5
- },
- {
-  "addr": "7PHPSS4btbBoRkheZ2guBKw9y3GPLJTNopTV48wupump",
-  "chain": "solana",
-  "symbol": "FATS",
-  "t": 1792889364,
-  "price": 3.588e-05,
-  "mcap": 35885,
-  "liq": 14429.44,
-  "score": 73.9
- },
- {
   "addr": "29qFbbCuNi84iojLL9D5xgrotrmDKnGZmCqKbofDpump",
   "chain": "solana",
   "symbol": "WingSlop",
@@ -4998,5 +4958,45 @@
   "mcap": 26258,
   "liq": 32356.38,
   "score": 69.1
+ },
+ {
+  "addr": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+  "chain": "solana",
+  "symbol": "Freenet",
+  "t": 1798275492,
+  "price": 4.435e-05,
+  "mcap": 44358,
+  "liq": 13424.04,
+  "score": 82.2
+ },
+ {
+  "addr": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+  "chain": "solana",
+  "symbol": "FlyTrader",
+  "t": 1798275492,
+  "price": 0.0001319,
+  "mcap": 131934,
+  "liq": 25099.95,
+  "score": 72.7
+ },
+ {
+  "addr": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+  "chain": "solana",
+  "symbol": "Pyon",
+  "t": 1798275492,
+  "price": 7.025e-05,
+  "mcap": 70119,
+  "liq": 17925.37,
+  "score": 67.2
+ },
+ {
+  "addr": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
+  "chain": "solana",
+  "symbol": "FMM",
+  "t": 1798275492,
+  "price": 4.283e-05,
+  "mcap": 42836,
+  "liq": 14427.57,
+  "score": 65.3
  }
 ]
