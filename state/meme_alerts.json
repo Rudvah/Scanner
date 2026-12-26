@@ -1,55 +1,5 @@
 [
  {
-  "addr": "Ap9VJCDz3QMHM2Ef93cmJ5fkz3UDjSh6YDAGhgPdpump",
-  "chain": "solana",
-  "symbol": "$MRLY",
-  "t": 1792853072,
-  "price": 7.708e-05,
-  "mcap": 76970,
-  "liq": 22734.54,
-  "score": 89.5
- },
- {
-  "addr": "BzoYWZL3fXC5KkzkA6dEh9pBKcv9NAqwkTxJReNxpump",
-  "chain": "solana",
-  "symbol": "VELK",
-  "t": 1792853072,
-  "price": 7.288e-05,
-  "mcap": 69300,
-  "liq": 21868.64,
-  "score": 77.7
- },
- {
-  "addr": "DEU2iFMPePKqpze4EqZn9i5yBzeQT3riwx7vwgVVpump",
-  "chain": "solana",
-  "symbol": "JEET",
-  "t": 1792864186,
-  "price": 5.272e-05,
-  "mcap": 52723,
-  "liq": 18831.53,
-  "score": 79.1
- },
- {
-  "addr": "DQSL3cVotoRw3fTG9bXwDnS7YuZz2bz9rjjtR8X9pump",
-  "chain": "solana",
-  "symbol": "AVON",
-  "t": 1792872834,
-  "price": 6.635e-05,
-  "mcap": 66358,
-  "liq": 20946.42,
-  "score": 86.5
- },
- {
-  "addr": "22rWiyDiY9GgxSrFiWC2vX1GxNxjkvrRPmZJDzv9pq6X",
-  "chain": "solana",
-  "symbol": "PARANOID",
-  "t": 1792872864,
-  "price": 3.284e-05,
-  "mcap": 32845,
-  "liq": 14077.66,
-  "score": 72.0
- },
- {
   "addr": "8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump",
   "chain": "solana",
   "symbol": "NETWORK",
@@ -4998,5 +4948,55 @@
   "mcap": 18769,
   "liq": 8035.62,
   "score": 73.7
+ },
+ {
+  "addr": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
+  "chain": "solana",
+  "symbol": "Pepe++",
+  "t": 1798252201,
+  "price": 0.0002993,
+  "mcap": 299370,
+  "liq": 56458.85,
+  "score": 78.5
+ },
+ {
+  "addr": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+  "chain": "solana",
+  "symbol": "PEPE++",
+  "t": 1798252201,
+  "price": 0.0001753,
+  "mcap": 175385,
+  "liq": 37992.55,
+  "score": 77.3
+ },
+ {
+  "addr": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+  "chain": "solana",
+  "symbol": "JellyStocks",
+  "t": 1798252201,
+  "price": 0.0007273,
+  "mcap": 727355,
+  "liq": 62108.1,
+  "score": 76.4
+ },
+ {
+  "addr": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+  "chain": "solana",
+  "symbol": "Scanny",
+  "t": 1798252201,
+  "price": 0.0001074,
+  "mcap": 107267,
+  "liq": 22044.52,
+  "score": 74.5
+ },
+ {
+  "addr": "0x05f414F52e0139659E6b51552e4fa0EE338214e8",
+  "chain": "base",
+  "symbol": "mmm",
+  "t": 1798252201,
+  "price": 0.0001094,
+  "mcap": 26258,
+  "liq": 32356.38,
+  "score": 69.1
  }
 ]
