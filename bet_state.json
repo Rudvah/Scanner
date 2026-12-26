@@ -1,9 +1,19 @@
 {
  "seen": {
+  "arb|66cb0f1b125af7ca4659af3183762b24|h2h|None|Arsenal to win:1.46|Crystal Palace to win:9.00|Draw:5.30": 1798299174.790143,
   "arb|680ffa7384c1137e4ff2049506e55af2|h2h|None|Draw:4.90|Hull City to win:6.60|Liverpool to win:1.57": 1798215412.038899,
   "arb|85a2379bc49135f2759709e55af0c4c6|h2h|None|Denver Nuggets to win:1.58|Golden State Warriors to win:2.83": 1798215412.038899,
   "arb|85a2379bc49135f2759709e55af0c4c6|h2h|None|Denver Nuggets to win:1.71|Golden State Warriors to win:2.56": 1798128640.60694,
   "arb|9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|None|Aston Villa to win:2.31|Draw:3.60|Leeds United to win:3.55": 1798128640.60694,
+  "arb|de67d90d643a0a3e7b6c41da95a1a0a5|h2h|None|Portland Trail Blazers to win:1.50|Washington Wizards to win:3.20": 1798299174.790143,
+  "arb|ea74062cacb8d0c5b9267b578f2c63db|h2h|None|Draw:4.02|Manchester City to win:2.08|Newcastle United to win:3.78": 1798299174.790143,
+  "val|35e5fdddd98872b3c4efe4a58ce46563|Coventry City to win|Betfair|5.10": 1798299174.790143,
+  "val|35e5fdddd98872b3c4efe4a58ce46563|Coventry City to win|Smarkets|5.10": 1798299174.790143,
+  "val|66cb0f1b125af7ca4659af3183762b24|Crystal Palace to win|Betfair|8.80": 1798299174.790143,
+  "val|66cb0f1b125af7ca4659af3183762b24|Crystal Palace to win|Matchbook|8.80": 1798299174.790143,
+  "val|66cb0f1b125af7ca4659af3183762b24|Crystal Palace to win|Smarkets|8.80": 1798299174.790143,
+  "val|66cb0f1b125af7ca4659af3183762b24|Crystal Palace to win|Unibet (NL)|9.00": 1798299174.790143,
+  "val|66cb0f1b125af7ca4659af3183762b24|Crystal Palace to win|Unibet (SE)|9.00": 1798299174.790143,
   "val|680ffa7384c1137e4ff2049506e55af2|Hull City to win|Betfair|6.60": 1798215412.038899,
   "val|680ffa7384c1137e4ff2049506e55af2|Hull City to win|Matchbook|6.60": 1798215412.038899,
   "val|680ffa7384c1137e4ff2049506e55af2|Hull City to win|Smarkets|6.60": 1798215412.038899,
@@ -13,6 +23,8 @@
   "val|b1e9a52f3e419403923222a22a6927ad|Brooklyn Nets to win|Betfair|5.50": 1798042823.668172,
   "val|b1e9a52f3e419403923222a22a6927ad|Brooklyn Nets to win|Marathon Bet|5.45": 1798042823.668172,
   "val|b1e9a52f3e419403923222a22a6927ad|Brooklyn Nets to win|Matchbook|5.60": 1798042823.668172,
-  "val|b1e9a52f3e419403923222a22a6927ad|Brooklyn Nets to win|Smarkets|5.50": 1798042823.668172
+  "val|b1e9a52f3e419403923222a22a6927ad|Brooklyn Nets to win|Smarkets|5.50": 1798042823.668172,
+  "val|de67d90d643a0a3e7b6c41da95a1a0a5|Washington Wizards to win|Unibet (NL)|3.20": 1798299174.790143,
+  "val|de67d90d643a0a3e7b6c41da95a1a0a5|Washington Wizards to win|Unibet (SE)|3.20": 1798299174.790143
  }
 }
