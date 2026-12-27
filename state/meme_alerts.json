@@ -1,45 +1,5 @@
 [
  {
-  "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "chain": "solana",
-  "symbol": "mihao",
-  "t": 1792951660,
-  "price": 3.022e-05,
-  "mcap": 28445,
-  "liq": 12929.6,
-  "score": 72.7
- },
- {
-  "addr": "Pairn5qtjZqVDMGbFuxMvLF6Mf7f2ZRSE46bNjyme67",
-  "chain": "solana",
-  "symbol": "PMD",
-  "t": 1792962252,
-  "price": 0.0001064,
-  "mcap": 106439,
-  "liq": 26879.73,
-  "score": 76.5
- },
- {
-  "addr": "GCN58WHB85WJ2kt3vwsmNUs8yhLTQNGcFguP77AKpump",
-  "chain": "solana",
-  "symbol": "SWENEE",
-  "t": 1792962252,
-  "price": 0.0009554,
-  "mcap": 945813,
-  "liq": 83811.19,
-  "score": 74.0
- },
- {
-  "addr": "D3oWE6gjnAaDV1iEPAwnhtLCPLN3LxRqRK8JRhMjpump",
-  "chain": "solana",
-  "symbol": "Tenmusu",
-  "t": 1792962252,
-  "price": 3.554e-05,
-  "mcap": 35544,
-  "liq": 14308.78,
-  "score": 72.5
- },
- {
   "addr": "9PPQ5jEY3UpXjAa22a1aMb12VjoYYfL21aC9RhSspump",
   "chain": "solana",
   "symbol": "GENNY",
@@ -4998,5 +4958,45 @@
   "mcap": 86863,
   "liq": 19824.47,
   "score": 72.3
+ },
+ {
+  "addr": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump",
+  "chain": "solana",
+  "symbol": "TORRES",
+  "t": 1798339387,
+  "price": 0.0003842,
+  "mcap": 384167,
+  "liq": 66723.32,
+  "score": 85.4
+ },
+ {
+  "addr": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
+  "chain": "solana",
+  "symbol": "CANDLE",
+  "t": 1798339387,
+  "price": 5.571e-05,
+  "mcap": 55711,
+  "liq": 14640.51,
+  "score": 74.0
+ },
+ {
+  "addr": "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump",
+  "chain": "solana",
+  "symbol": "3DDAMIEN",
+  "t": 1798339387,
+  "price": 4.193e-05,
+  "mcap": 41937,
+  "liq": 12995.18,
+  "score": 71.1
+ },
+ {
+  "addr": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
+  "chain": "solana",
+  "symbol": "Cryptokoin",
+  "t": 1798339387,
+  "price": 1.702e-05,
+  "mcap": 17028,
+  "liq": 8261.81,
+  "score": 65.5
  }
 ]
