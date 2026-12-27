@@ -699,5 +699,20 @@
  "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": {
   "t": 1798339387,
   "r": "alerted"
+ },
+ "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump": {
+  "t": 1798364964,
+  "r": "unsafe",
+  "why": [
+   "Large Amount of LP Unlocked",
+   "Low Liquidity"
+  ]
+ },
+ "FntxLNFEhCooJuowE2NDWWJreHBtpkAN56aKEaahpump": {
+  "t": 1798364964,
+  "r": "unsafe",
+  "why": [
+   "Creator history of rugged tokens"
+  ]
  }
 }
