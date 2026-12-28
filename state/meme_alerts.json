@@ -1,45 +1,5 @@
 [
  {
-  "addr": "7tBFpmJe48sb6Ho61QTwACeoPgh1wx4D39v3FKZTpump",
-  "chain": "solana",
-  "symbol": "Nevada",
-  "t": 1793045073,
-  "price": 3.825e-05,
-  "mcap": 38256,
-  "liq": 14695.62,
-  "score": 77.6
- },
- {
-  "addr": "CNZb6yDRfEWphA1EAiNAThGTJSBpJvP2UnpCnuzwrift",
-  "chain": "solana",
-  "symbol": "RIFT",
-  "t": 1793059118,
-  "price": 2.476e-05,
-  "mcap": 23855,
-  "liq": 11848.88,
-  "score": 68.3
- },
- {
-  "addr": "CufvRbdcYz3zRHYhAp4efhYu7TA3KkoqAFWqnzsVuh9V",
-  "chain": "solana",
-  "symbol": "Leverage",
-  "t": 1793076464,
-  "price": 5.495e-05,
-  "mcap": 53841,
-  "liq": 20223.99,
-  "score": 77.1
- },
- {
-  "addr": "E6exteuDy1u6u3FfQV7SvPyU4XPdcBGi4cBnqrusocat",
-  "chain": "solana",
-  "symbol": "CAT",
-  "t": 1793076464,
-  "price": 6.721e-05,
-  "mcap": 67216,
-  "liq": 20828.19,
-  "score": 76.9
- },
- {
   "addr": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
   "chain": "solana",
   "symbol": "IF",
@@ -4998,5 +4958,45 @@
   "mcap": 21240,
   "liq": 8752.04,
   "score": 68.4
+ },
+ {
+  "addr": "H96Pspqez1yvHVuHymAJsqyoayQEpuonc8N31wzQpump",
+  "chain": "solana",
+  "symbol": "Quant",
+  "t": 1798421296,
+  "price": 3.554e-05,
+  "mcap": 35480,
+  "liq": 11468.21,
+  "score": 78.1
+ },
+ {
+  "addr": "0x3Fc5b45F0Ec73F0289b57ddB86c0d12d14B60314",
+  "chain": "base",
+  "symbol": "PCT",
+  "t": 1798421296,
+  "price": 0.000146,
+  "mcap": 35055,
+  "liq": 37195.41,
+  "score": 72.5
+ },
+ {
+  "addr": "HpCEM74Tn4LNTfwLDAJK5TnC8umqj28UXPbZuQ2CHsM8",
+  "chain": "solana",
+  "symbol": "GOLDRUSH",
+  "t": 1798421296,
+  "price": 3.456e-05,
+  "mcap": 34568,
+  "liq": 11731.74,
+  "score": 68.7
+ },
+ {
+  "addr": "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT",
+  "chain": "solana",
+  "symbol": "DEWAR",
+  "t": 1798421296,
+  "price": 2.197e-05,
+  "mcap": 21973,
+  "liq": 12752.62,
+  "score": 67.6
  }
 ]
