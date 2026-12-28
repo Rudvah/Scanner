@@ -1,25 +1,5 @@
 [
  {
-  "addr": "5zTLJ9JxQRDeTxfm8onF8Gbf7J9tfXFwRbubaLs3pump",
-  "chain": "solana",
-  "symbol": "Particle",
-  "t": 1793076464,
-  "price": 7.071e-05,
-  "mcap": 68112,
-  "liq": 21155.46,
-  "score": 70.3
- },
- {
-  "addr": "Fek7BGWxw9MabKejxFdhEftygFkJXcQjezk99fkTmKaX",
-  "chain": "solana",
-  "symbol": "TS",
-  "t": 1793095941,
-  "price": 1.898e-05,
-  "mcap": 18985,
-  "liq": 11785.53,
-  "score": 72.1
- },
- {
   "addr": "HMTwjQPHbf82woGKMwDyPHAxgpwVj4boFQPMwk5Bpump",
   "chain": "solana",
   "symbol": "Blackout",
@@ -4998,5 +4978,25 @@
   "mcap": 47685,
   "liq": 13560.73,
   "score": 73.5
+ },
+ {
+  "addr": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
+  "chain": "solana",
+  "symbol": "WAGMI",
+  "t": 1798487108,
+  "price": 0.0001191,
+  "mcap": 119092,
+  "liq": 21427.79,
+  "score": 77.9
+ },
+ {
+  "addr": "Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ",
+  "chain": "solana",
+  "symbol": "Hero",
+  "t": 1798487108,
+  "price": 3.021e-05,
+  "mcap": 30215,
+  "liq": 11811.08,
+  "score": 75.3
  }
 ]
