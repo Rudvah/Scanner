@@ -1,25 +1,5 @@
 [
  {
-  "addr": "HMTwjQPHbf82woGKMwDyPHAxgpwVj4boFQPMwk5Bpump",
-  "chain": "solana",
-  "symbol": "Blackout",
-  "t": 1793095941,
-  "price": 5.984e-05,
-  "mcap": 57152,
-  "liq": 18782.81,
-  "score": 68.2
- },
- {
-  "addr": "J7ZfGzTcDwHhxhRCDFgSy4avH2xoBQczz9d4wJXrpump",
-  "chain": "solana",
-  "symbol": "TON",
-  "t": 1793116647,
-  "price": 0.0003048,
-  "mcap": 300692,
-  "liq": 46089.43,
-  "score": 67.0
- },
- {
   "addr": "EewKK6jLaWNo4KmKgruGEp3b3jv2jbY8EtW9eziLpump",
   "chain": "solana",
   "symbol": "RATIOED",
@@ -4998,5 +4978,25 @@
   "mcap": 30215,
   "liq": 11811.08,
   "score": 75.3
+ },
+ {
+  "addr": "8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump",
+  "chain": "solana",
+  "symbol": "EDGER",
+  "t": 1798487164,
+  "price": 2.147e-05,
+  "mcap": 21448,
+  "liq": 8497.39,
+  "score": 83.5
+ },
+ {
+  "addr": "hLJ6VjghVkswKktpTb1g5oeg5ndTc5mR3xRptJysUqp",
+  "chain": "solana",
+  "symbol": "Hentai",
+  "t": 1798487164,
+  "price": 1.954e-05,
+  "mcap": 19506,
+  "liq": 8009.41,
+  "score": 68.1
  }
 ]
