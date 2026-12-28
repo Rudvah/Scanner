@@ -1,15 +1,5 @@
 [
  {
-  "addr": "GZd9LCziRNVXQWfsQ5jakdGLnkVBK7jtX3PjQjors7kT",
-  "chain": "solana",
-  "symbol": "IF",
-  "t": 1793076464,
-  "price": 2.576e-05,
-  "mcap": 25761,
-  "liq": 13564.44,
-  "score": 71.6
- },
- {
   "addr": "5zTLJ9JxQRDeTxfm8onF8Gbf7J9tfXFwRbubaLs3pump",
   "chain": "solana",
   "symbol": "Particle",
@@ -4998,5 +4988,15 @@
   "mcap": 21973,
   "liq": 12752.62,
   "score": 67.6
+ },
+ {
+  "addr": "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump",
+  "chain": "solana",
+  "symbol": "BAMBI",
+  "t": 1798447420,
+  "price": 4.772e-05,
+  "mcap": 47685,
+  "liq": 13560.73,
+  "score": 73.5
  }
 ]

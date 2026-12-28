@@ -1,20 +1,4 @@
 {
- "42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": {
-  "t": 1797225198,
-  "r": "alerted"
- },
- "8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump": {
-  "t": 1797225198,
-  "r": "alerted"
- },
- "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump": {
-  "t": 1797225198,
-  "r": "alerted"
- },
- "0x5b6cAb73BC3e82A8d17dC79b90FF9D172a5F4cd0": {
-  "t": 1797225198,
-  "r": "alerted"
- },
  "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": {
   "t": 1797289684,
   "r": "alerted"
@@ -759,6 +743,18 @@
  },
  "GuVRiNCjVGodq94dnxREcbgYwYxY4fFgM91Cqz2V11WT": {
   "t": 1798421296,
+  "r": "alerted"
+ },
+ "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": {
+  "t": 1798447420,
+  "r": "unsafe",
+  "why": [
+   "Top 10 holders high ownership",
+   "Single holder ownership"
+  ]
+ },
+ "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump": {
+  "t": 1798447420,
   "r": "alerted"
  }
 }
