@@ -1,25 +1,5 @@
 [
  {
-  "addr": "HDwZkNNh8Bt9oPP51xrPwGyKxDUR2YorHiAHGuiypump",
-  "chain": "solana",
-  "symbol": "QUBIT",
-  "t": 1793193656,
-  "price": 0.0001708,
-  "mcap": 165217,
-  "liq": 36485.95,
-  "score": 85.6
- },
- {
-  "addr": "96AUKiHdkZHAj4S4VjHdAY2KGDztaG8Tt8sLZpSPWRAY",
-  "chain": "solana",
-  "symbol": "MANTA",
-  "t": 1793193656,
-  "price": 2.8e-05,
-  "mcap": 28003,
-  "liq": 14549.64,
-  "score": 75.8
- },
- {
   "addr": "GF74fBfcaeLjUiUwKpRiUbvMQtTvNyzMoo6KNyyqNyk6",
   "chain": "solana",
   "symbol": "STONKLANA",
@@ -4998,5 +4978,25 @@
   "mcap": 24011,
   "liq": 30327.11,
   "score": 68.9
+ },
+ {
+  "addr": "8JEtEq7VFS5wugFPyZDeHTB9GVgDVWuCfdfcF716pump",
+  "chain": "solana",
+  "symbol": "MIKO",
+  "t": 1798588271,
+  "price": 3.396e-05,
+  "mcap": 33964,
+  "liq": 10934.37,
+  "score": 84.2
+ },
+ {
+  "addr": "BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9",
+  "chain": "solana",
+  "symbol": "GHZ",
+  "t": 1798588271,
+  "price": 2.09e-05,
+  "mcap": 20037,
+  "liq": 8407.58,
+  "score": 75.5
  }
 ]
