@@ -1,25 +1,5 @@
 [
  {
-  "addr": "69Y6D9xQKkDYPvESDiKaQpU9Z5FXzY8LB7PthQkmpump",
-  "chain": "solana",
-  "symbol": "Rapport",
-  "t": 1793167304,
-  "price": 0.0006207,
-  "mcap": 598750,
-  "liq": 67418.55,
-  "score": 80.6
- },
- {
-  "addr": "DDgEb1AyoqR81NNTJX44AgpfYkbnWAegf4BrxP1Bpump",
-  "chain": "solana",
-  "symbol": "DORA",
-  "t": 1793167304,
-  "price": 6.033e-05,
-  "mcap": 57276,
-  "liq": 19228.88,
-  "score": 65.0
- },
- {
   "addr": "HDwZkNNh8Bt9oPP51xrPwGyKxDUR2YorHiAHGuiypump",
   "chain": "solana",
   "symbol": "QUBIT",
@@ -4998,5 +4978,25 @@
   "mcap": 218043,
   "liq": 35633.28,
   "score": 66.3
+ },
+ {
+  "addr": "8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond",
+  "chain": "solana",
+  "symbol": "BOPZOP",
+  "t": 1798568002,
+  "price": 4.464e-05,
+  "mcap": 44181,
+  "liq": 22664.13,
+  "score": 74.3
+ },
+ {
+  "addr": "0xB32AdA59032484475D04d58ed039B15C37EcE9A4",
+  "chain": "base",
+  "symbol": "Max",
+  "t": 1798568002,
+  "price": 0.0001,
+  "mcap": 24011,
+  "liq": 30327.11,
+  "score": 68.9
  }
 ]
