@@ -1,15 +1,5 @@
 [
  {
-  "addr": "FfR4XdDPVrRmq7SFhkaH4srv54uFnNW2wfi83eNPpump",
-  "chain": "solana",
-  "symbol": "THINKGUY",
-  "t": 1793146496,
-  "price": 4.551e-05,
-  "mcap": 43206,
-  "liq": 16418.61,
-  "score": 67.7
- },
- {
   "addr": "69Y6D9xQKkDYPvESDiKaQpU9Z5FXzY8LB7PthQkmpump",
   "chain": "solana",
   "symbol": "Rapport",
@@ -4998,5 +4988,15 @@
   "mcap": 104576,
   "liq": 24949.59,
   "score": 63.8
+ },
+ {
+  "addr": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+  "chain": "solana",
+  "symbol": "FIDEL",
+  "t": 1798539946,
+  "price": 0.0002293,
+  "mcap": 218043,
+  "liq": 35633.28,
+  "score": 66.3
  }
 ]
