@@ -1,15 +1,5 @@
 [
  {
-  "addr": "GF74fBfcaeLjUiUwKpRiUbvMQtTvNyzMoo6KNyyqNyk6",
-  "chain": "solana",
-  "symbol": "STONKLANA",
-  "t": 1793193656,
-  "price": 0.0002449,
-  "mcap": 244938,
-  "liq": 160987.83,
-  "score": 60.0
- },
- {
   "addr": "9rdw2ukP4gW5rQFS1RZrFdmpmB9tBFdngsYXP5NLpump",
   "chain": "solana",
   "symbol": "garry",
@@ -4998,5 +4988,15 @@
   "mcap": 20037,
   "liq": 8407.58,
   "score": 75.5
+ },
+ {
+  "addr": "0xb20000000000000000000036A7667E53863B77CB",
+  "chain": "base",
+  "symbol": "ANTS",
+  "t": 1798588296,
+  "price": 6.89e-05,
+  "mcap": 68905,
+  "liq": 61328.89,
+  "score": 70.0
  }
 ]
