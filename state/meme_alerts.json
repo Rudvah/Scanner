@@ -1,15 +1,5 @@
 [
  {
-  "addr": "B3gsiynnGCcAdGPwigWyCnjy6t1hf8vR62ZDBwngpump",
-  "chain": "solana",
-  "symbol": "PVE",
-  "t": 1793241505,
-  "price": 2.072e-05,
-  "mcap": 19702,
-  "liq": 10534.63,
-  "score": 66.8
- },
- {
   "addr": "Bnxttv7gQHYP1n9JyXuiATWKtxxJPc6sJJzeRFVBuuu",
   "chain": "solana",
   "symbol": "Bu",
@@ -4998,5 +4988,15 @@
   "mcap": 46787,
   "liq": 14022.12,
   "score": 61.1
+ },
+ {
+  "addr": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
+  "chain": "solana",
+  "symbol": "SATP",
+  "t": 1798660978,
+  "price": 2.346e-05,
+  "mcap": 23436,
+  "liq": 11705.58,
+  "score": 74.2
  }
 ]
