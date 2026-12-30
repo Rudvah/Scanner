@@ -1,25 +1,5 @@
 [
  {
-  "addr": "9rdw2ukP4gW5rQFS1RZrFdmpmB9tBFdngsYXP5NLpump",
-  "chain": "solana",
-  "symbol": "garry",
-  "t": 1793193685,
-  "price": 2.954e-05,
-  "mcap": 28222,
-  "liq": 12946.99,
-  "score": 62.0
- },
- {
-  "addr": "DUKEjskPBoszW4xEowcSWptekuUZpwLFv6nTt5Cmpump",
-  "chain": "solana",
-  "symbol": "HOUSECOIN",
-  "t": 1793213918,
-  "price": 4.239e-05,
-  "mcap": 42390,
-  "liq": 15826.61,
-  "score": 71.3
- },
- {
   "addr": "2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump",
   "chain": "solana",
   "symbol": "PODCAT",
@@ -4998,5 +4978,25 @@
   "mcap": 68905,
   "liq": 61328.89,
   "score": 70.0
+ },
+ {
+  "addr": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
+  "chain": "solana",
+  "symbol": "GLORP",
+  "t": 1798606650,
+  "price": 0.000106,
+  "mcap": 102473,
+  "liq": 27208.37,
+  "score": 74.8
+ },
+ {
+  "addr": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
+  "chain": "solana",
+  "symbol": "NEBULA",
+  "t": 1798606650,
+  "price": 4.48e-05,
+  "mcap": 30351,
+  "liq": 12802.23,
+  "score": 61.4
  }
 ]
