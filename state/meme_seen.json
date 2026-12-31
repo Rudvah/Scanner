@@ -1,11 +1,4 @@
 {
- "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump": {
-  "t": 1797515894,
-  "r": "unsafe",
-  "why": [
-   "Creator history of rugged tokens"
-  ]
- },
  "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": {
   "t": 1797533633,
   "r": "unsafe",
@@ -798,6 +791,18 @@
  },
  "vE6joLEedq58feSREL45u7goFtMVpiymjdHZ23ypump": {
   "t": 1798679587,
+  "r": "alerted"
+ },
+ "0xE2ca46F966a5005734AcEBD5287bAD6962c2dD03": {
+  "t": 1798735073,
+  "r": "alerted"
+ },
+ "0x40EBF3C8D1C8C3464735A91A77DF212c450b3E85": {
+  "t": 1798735073,
+  "r": "alerted"
+ },
+ "0xe60fBbDfCcd3a82EBc10531449c9058c7420c7b6": {
+  "t": 1798735073,
   "r": "alerted"
  }
 }

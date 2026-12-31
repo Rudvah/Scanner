@@ -1,35 +1,5 @@
 [
  {
-  "addr": "etRgw1DVduNwoSdrwaMcnb6Yy16CShyv34SYWuApump",
-  "chain": "solana",
-  "symbol": "SAFU",
-  "t": 1793371791,
-  "price": 0.0005754,
-  "mcap": 569405,
-  "liq": 61694.99,
-  "score": 75.5
- },
- {
-  "addr": "E5ybm4acARqNKEAHpUqYG1BRLpYai9anMz8enAHpump",
-  "chain": "solana",
-  "symbol": "SKIVE",
-  "t": 1793371791,
-  "price": 5.444e-05,
-  "mcap": 54441,
-  "liq": 17568.85,
-  "score": 71.4
- },
- {
-  "addr": "BK4sWbteR1EhULXACs7khW1dasdF9LEkjuS9BAV3pump",
-  "chain": "solana",
-  "symbol": "minecat",
-  "t": 1793389844,
-  "price": 6.685e-05,
-  "mcap": 66852,
-  "liq": 20926.13,
-  "score": 82.8
- },
- {
   "addr": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
   "chain": "solana",
   "symbol": "WASTED",
@@ -4998,5 +4968,35 @@
   "mcap": 20156,
   "liq": 8389.83,
   "score": 67.4
+ },
+ {
+  "addr": "0xE2ca46F966a5005734AcEBD5287bAD6962c2dD03",
+  "chain": "base",
+  "symbol": "SOLC",
+  "t": 1798735073,
+  "price": 0.0001482,
+  "mcap": 35578,
+  "liq": 37571.33,
+  "score": 71.1
+ },
+ {
+  "addr": "0x40EBF3C8D1C8C3464735A91A77DF212c450b3E85",
+  "chain": "base",
+  "symbol": "SPACEBALLS",
+  "t": 1798735073,
+  "price": 0.0001401,
+  "mcap": 33638,
+  "liq": 36715.33,
+  "score": 71.0
+ },
+ {
+  "addr": "0xe60fBbDfCcd3a82EBc10531449c9058c7420c7b6",
+  "chain": "base",
+  "symbol": "SOLC",
+  "t": 1798735073,
+  "price": 9.139e-05,
+  "mcap": 21935,
+  "liq": 29577.71,
+  "score": 65.8
  }
 ]
