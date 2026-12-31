@@ -1,25 +1,5 @@
 [
  {
-  "addr": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
-  "chain": "solana",
-  "symbol": "WASTED",
-  "t": 1793389844,
-  "price": 0.0006025,
-  "mcap": 591133,
-  "liq": 63907.91,
-  "score": 76.7
- },
- {
-  "addr": "5wCqCq6jbppuTocMeq6zd4UywAm64L1QNNxvEDAHpump",
-  "chain": "solana",
-  "symbol": "TYGR",
-  "t": 1793389844,
-  "price": 0.0003265,
-  "mcap": 320798,
-  "liq": 53993.7,
-  "score": 76.1
- },
- {
   "addr": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
   "chain": "solana",
   "symbol": "TRK",
@@ -4998,5 +4978,25 @@
   "mcap": 21935,
   "liq": 29577.71,
   "score": 65.8
+ },
+ {
+  "addr": "0xf93967142d9f8e6649Fea70ad7D2618399e96cD1",
+  "chain": "base",
+  "symbol": "BookTapes",
+  "t": 1798756097,
+  "price": 0.0001243,
+  "mcap": 29853,
+  "liq": 34658.54,
+  "score": 80.7
+ },
+ {
+  "addr": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+  "chain": "solana",
+  "symbol": "AMM",
+  "t": 1798756097,
+  "price": 2.131e-05,
+  "mcap": 21194,
+  "liq": 9032.87,
+  "score": 69.9
  }
 ]

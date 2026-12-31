@@ -1,30 +1,4 @@
 {
- "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": {
-  "t": 1797533633,
-  "r": "unsafe",
-  "why": [
-   "Low Liquidity"
-  ]
- },
- "8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp": {
-  "t": 1797533633,
-  "r": "unsafe",
-  "why": [
-   "Low Liquidity"
-  ]
- },
- "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump": {
-  "t": 1797533633,
-  "r": "alerted"
- },
- "0x3Ae107B2a7A60E90b8a18233d95EB1DfEfBCB2C5": {
-  "t": 1797533633,
-  "r": "alerted"
- },
- "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia": {
-  "t": 1797533633,
-  "r": "alerted"
- },
  "9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump": {
   "t": 1797547182,
   "r": "unsafe",
@@ -803,6 +777,14 @@
  },
  "0xe60fBbDfCcd3a82EBc10531449c9058c7420c7b6": {
   "t": 1798735073,
+  "r": "alerted"
+ },
+ "0xf93967142d9f8e6649Fea70ad7D2618399e96cD1": {
+  "t": 1798756097,
+  "r": "alerted"
+ },
+ "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump": {
+  "t": 1798756097,
   "r": "alerted"
  }
 }
