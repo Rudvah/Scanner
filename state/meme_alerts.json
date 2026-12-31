@@ -1,45 +1,5 @@
 [
  {
-  "addr": "Bnxttv7gQHYP1n9JyXuiATWKtxxJPc6sJJzeRFVBuuu",
-  "chain": "solana",
-  "symbol": "Bu",
-  "t": 1793265640,
-  "price": 2.693e-05,
-  "mcap": 26937,
-  "liq": 12095.37,
-  "score": 78.0
- },
- {
-  "addr": "8HLSVns9QeHkWmWjADEkCsK7ut8zzukCMmMCfKbgpump",
-  "chain": "solana",
-  "symbol": "Perpium",
-  "t": 1793290762,
-  "price": 3.908e-05,
-  "mcap": 37398,
-  "liq": 16112.7,
-  "score": 75.6
- },
- {
-  "addr": "AHgqStQviBDBiPra3cLxb8gQs2auRAmXT4s9v7LKpump",
-  "chain": "solana",
-  "symbol": "SAFU",
-  "t": 1793322908,
-  "price": 3.406e-05,
-  "mcap": 32974,
-  "liq": 13934.68,
-  "score": 69.9
- },
- {
-  "addr": "0x1D6313cc032c54Bc1Bb7e650d26dE95Be0356031",
-  "chain": "base",
-  "symbol": "AODF",
-  "t": 1793371791,
-  "price": 0.0001292,
-  "mcap": 274933,
-  "liq": 66058.43,
-  "score": 76.8
- },
- {
   "addr": "etRgw1DVduNwoSdrwaMcnb6Yy16CShyv34SYWuApump",
   "chain": "solana",
   "symbol": "SAFU",
@@ -4998,5 +4958,45 @@
   "mcap": 23436,
   "liq": 11705.58,
   "score": 74.2
+ },
+ {
+  "addr": "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump",
+  "chain": "solana",
+  "symbol": "SOCKS",
+  "t": 1798679587,
+  "price": 0.000115,
+  "mcap": 114970,
+  "liq": 21856.46,
+  "score": 81.0
+ },
+ {
+  "addr": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
+  "chain": "solana",
+  "symbol": "RAT",
+  "t": 1798679587,
+  "price": 0.0001905,
+  "mcap": 190517,
+  "liq": 30198.54,
+  "score": 72.4
+ },
+ {
+  "addr": "H74pv91Efjav9aEhgrMK4T4phzChPg1XjTXTSkQgws74",
+  "chain": "solana",
+  "symbol": "BLOCK",
+  "t": 1798679587,
+  "price": 5.386e-05,
+  "mcap": 53866,
+  "liq": 16200.57,
+  "score": 69.8
+ },
+ {
+  "addr": "vE6joLEedq58feSREL45u7goFtMVpiymjdHZ23ypump",
+  "chain": "solana",
+  "symbol": "Game",
+  "t": 1798679587,
+  "price": 2.018e-05,
+  "mcap": 20156,
+  "liq": 8389.83,
+  "score": 67.4
  }
 ]
