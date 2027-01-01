@@ -1,15 +1,5 @@
 [
  {
-  "addr": "E8c9gvuE7gW4R8AVcaTCbbTG1zJGdUR9KGtS94eXBAGS",
-  "chain": "solana",
-  "symbol": "TRK",
-  "t": 1793389844,
-  "price": 3.027e-05,
-  "mcap": 30279,
-  "liq": 13486.84,
-  "score": 72.3
- },
- {
   "addr": "ACv7iJ7xVfohvfXp3dt7AfAPcekL2dHsYCbJw8Vp1osr",
   "chain": "solana",
   "symbol": "RETARD",
@@ -4998,5 +4988,15 @@
   "mcap": 21194,
   "liq": 9032.87,
   "score": 69.9
+ },
+ {
+  "addr": "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump",
+  "chain": "solana",
+  "symbol": "ROKO",
+  "t": 1798772679,
+  "price": 2.309e-05,
+  "mcap": 23096,
+  "liq": 8943.33,
+  "score": 75.6
  }
 ]
