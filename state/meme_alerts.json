@@ -1,45 +1,5 @@
 [
  {
-  "addr": "nG3jfPQHU2ZQhPERkTZD8YPSAsrrWiePPDcm9jxpump",
-  "chain": "solana",
-  "symbol": "ARNOLD",
-  "t": 1793402845,
-  "price": 9.066e-05,
-  "mcap": 88724,
-  "liq": 23394.57,
-  "score": 74.3
- },
- {
-  "addr": "HgxEGTZ1Epb64RrYqcuHkqb1gGWWnF5WcPTCDWzApump",
-  "chain": "solana",
-  "symbol": "iCoin",
-  "t": 1793402845,
-  "price": 0.0007198,
-  "mcap": 695849,
-  "liq": 79846.57,
-  "score": 70.8
- },
- {
-  "addr": "FGrGAFiBjSb3hZ5YHquFqnSsoBHnWqJttsQq6srDmeUA",
-  "chain": "solana",
-  "symbol": "REMARC",
-  "t": 1793402845,
-  "price": 3.366e-05,
-  "mcap": 33670,
-  "liq": 15484.69,
-  "score": 69.8
- },
- {
-  "addr": "8DKHFW32ApiG6xLYrTDTxkWMGxdDyASfNnSaWwCbpump",
-  "chain": "solana",
-  "symbol": "SUPER",
-  "t": 1793474931,
-  "price": 0.0001139,
-  "mcap": 113980,
-  "liq": 26576.23,
-  "score": 89.6
- },
- {
   "addr": "4R9jUfYAifDyiLz9Tx6bHpPqkvh3GRom71YEapkUpump",
   "chain": "solana",
   "symbol": "DUEL",
@@ -4998,5 +4958,45 @@
   "mcap": 112292,
   "liq": 21833.79,
   "score": 63.6
+ },
+ {
+  "addr": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump",
+  "chain": "solana",
+  "symbol": "NEMOTRON",
+  "t": 1798831669,
+  "price": 5.354e-05,
+  "mcap": 53493,
+  "liq": 14178.15,
+  "score": 84.4
+ },
+ {
+  "addr": "4yMeyarBkne8wN3CNbb4GWGXQx1gk3yGKNDb5D3pump",
+  "chain": "solana",
+  "symbol": "yang",
+  "t": 1798831669,
+  "price": 2.188e-05,
+  "mcap": 21882,
+  "liq": 8614.14,
+  "score": 82.5
+ },
+ {
+  "addr": "0x55A2A5E80cab4D355D4B8c91a202e9f004D0F37B",
+  "chain": "base",
+  "symbol": "LM",
+  "t": 1798831669,
+  "price": 0.000129,
+  "mcap": 30963,
+  "liq": 35352.35,
+  "score": 81.9
+ },
+ {
+  "addr": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+  "chain": "solana",
+  "symbol": "CREATE",
+  "t": 1798831669,
+  "price": 3.884e-05,
+  "mcap": 38840,
+  "liq": 16168,
+  "score": 66.9
  }
 ]
