@@ -1,16 +1,4 @@
 {
- "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": {
-  "t": 1797580150,
-  "r": "unsafe",
-  "why": [
-   "Top 10 holders high ownership",
-   "Single holder ownership"
-  ]
- },
- "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": {
-  "t": 1797580150,
-  "r": "alerted"
- },
  "2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH": {
   "t": 1797604816,
   "r": "alerted"
@@ -739,6 +727,10 @@
  },
  "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump": {
   "t": 1798772679,
+  "r": "alerted"
+ },
+ "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": {
+  "t": 1798803525,
   "r": "alerted"
  }
 }
